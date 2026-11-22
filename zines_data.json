@@ -28,7 +28,7 @@
     "movement_company": "Vostok",
     "lane_id": "otros",
     "has_zine": true,
-      "_comment_project_status": "Valores válidos de project_status: active, payment, prototyping, production, in_delivery y delivered.",
+    "_comment_project_status": "Valores válidos de project_status: active, payment, prototyping, production, in_delivery y delivered.",
     "project_status": "delivered",
     "water_resist": 200,
     "models": [
@@ -60,7 +60,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/apocalypse_now",
     "pdfFolder": "HdR zines/Apocalypse Now",
     "movement_company": "Seiko",
@@ -100,7 +102,7 @@
     "complications": [],
     "sourceFolder": "hdr_zines_src/grand_belize",
     "pdfFolder": "HdR zines/Candino Grand Belize",
-    "movement_company": "STP",
+    "movement_company": "Soprod",
     "lane_id": "otros",
     "has_zine": true,
     "notes": "Grand Belize Candino COSC certified, 7-year project. Price not found in thread 105642",
@@ -133,7 +135,9 @@
     "movement_id": "TY3620-2",
     "lift_angle": 44,
     "lift_angle_notes": "Suposición — por familia ST36, clon del Unitas 6498; sin ficha propia independiente.",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/ferroviario",
     "pdfFolder": "HdR zines/Ferroviario",
     "movement_company": "Seagull",
@@ -208,7 +212,10 @@
     "movement_id": "ST-1901",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175; sin ficha propia del ST1901.",
-    "complications": ["chronograph", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/galeno",
     "pdfFolder": "HdR zines/Galeno",
@@ -285,7 +292,11 @@
     "movement_id": "3133",
     "lift_angle": 51,
     "lift_angle_notes": "Confirmado — tabla especializada TZ-UK.",
-    "complications": ["chronograph", "date", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "date",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/okeah",
     "pdfFolder": "HdR zines/Okeah Final Edition",
@@ -322,7 +333,10 @@
     "movement_id": "ST16",
     "lift_angle": 49,
     "lift_angle_notes": "Suposición — identidad de escape con Miyota 8205/8215 (Watch-Wiki.org, Chinese Watch Wiki, WatchUSeek y Grail-Watch coinciden en que solo cambia el módulo de automático); sin ficha propia con el dato.",
-    "complications": ["gmt", "date"],
+    "complications": [
+      "gmt",
+      "date"
+    ],
     "movement_company": "Seagull",
     "lane_id": "otros",
     "has_zine": false,
@@ -356,7 +370,9 @@
     "movement_id": "ST-2542",
     "lift_angle": null,
     "lift_angle_notes": "Sin dato — familia ST25, desarrollo propio de Tianjin Seagull (2000), no es clon de Unitas ni de ETA confirmado; Caliber Corner no publica el ángulo.",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/parnis_marina",
     "pdfFolder": "HdR zines/Parnis Marina Militare",
     "movement_company": "Seagull",
@@ -393,7 +409,10 @@
     "movement_id": "ST2542",
     "lift_angle": null,
     "lift_angle_notes": "Sin dato — familia ST25, desarrollo propio de Tianjin Seagull (2000), no es clon de Unitas ni de ETA confirmado; Caliber Corner no publica el ángulo.",
-    "complications": ["power_reserve", "small_seconds"],
+    "complications": [
+      "power_reserve",
+      "small_seconds"
+    ],
     "movement_company": "Seagull",
     "lane_id": "otros",
     "has_zine": false,
@@ -429,13 +448,18 @@
     "movement_id": "8205",
     "lift_angle": 49,
     "lift_angle_notes": "Confirmado — ficha técnica oficial Miyota.",
-    "complications": ["date", "day"],
+    "complications": [
+      "date",
+      "day"
+    ],
     "sourceFolder": "hdr_zines_src/potemkin",
     "pdfFolder": "HdR zines/RSWC Potemkin",
     "movement_company": "Miyota",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "notes": "Case measures 45mm tip-to-tip, 43.5mm at center; 15mm thick including crystal. Reservations open until 2026-07-26; units below are the 100/100 production targets from the official announcement (post #800 by Gasparacha, 2026-07-18), not final delivered figures.",
     "project_status": "prototyping",
     "water_resist": 300,
@@ -504,7 +528,10 @@
     "movement_id": "6460",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — el propio proyecto lo describe como clon del ETA 2836-2 (50° confirmado).",
-    "complications": ["gmt", "date"],
+    "complications": [
+      "gmt",
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/airliner",
     "pdfFolder": "HdR zines/RSWC Airliner GMT",
     "movement_company": "Hangzhou",
@@ -540,7 +567,10 @@
     "movement_id": "6460",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — el propio proyecto lo describe como clon del ETA 2836-2 (50° confirmado).",
-    "complications": ["gmt", "date"],
+    "complications": [
+      "gmt",
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/airliner_ii",
     "pdfFolder": "HdR zines/RSWC Airliner II",
     "movement_company": "Hangzhou",
@@ -576,7 +606,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/bushido",
     "pdfFolder": "HdR zines/RSWC Bushido",
     "movement_company": "Seiko",
@@ -613,10 +645,12 @@
     "movement_id": "PT5000",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — clon dimensional 1:1 documentado del ETA 2824-2 (25,6mm/4,6mm/25 rubíes, piezas intercambiables).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/decotimer",
     "pdfFolder": "HdR zines/RSWC Deco-Timer",
-    "movement_company": "Hangzhou",
+    "movement_company": "HK Precision Technology",
     "lane_id": "rswc",
     "has_zine": true,
     "lug_to_lug": 49,
@@ -688,7 +722,9 @@
     "movement_id": "ST3621",
     "lift_angle": 44,
     "lift_angle_notes": "Confirmado — 17jewels.info, medición real en 6 posiciones, corre en spec de cronómetro.",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/eagle_one",
     "pdfFolder": "HdR zines/RSWC Eagle One",
     "movement_company": "Seagull",
@@ -724,7 +760,10 @@
     "movement_id": "ST19",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175.",
-    "complications": ["chronograph", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/eagle_two",
     "pdfFolder": "HdR zines/RSWC Eagle Two",
@@ -761,14 +800,21 @@
     "movement_id": "SL-4601",
     "lift_angle": 52,
     "lift_angle_notes": "Suposición — identidad de escape con Peacock SL4609 (51,5° confirmado por Caliber Corner, redondeado a 52°), ambos cam-lever tipo Valjoux/ETA 7750; SL4601 descrito como clon aún más directo del 7750 que el propio SL4609.",
-    "complications": ["chronograph", "date", "day", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "date",
+      "day",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/forest_defender",
     "pdfFolder": "HdR zines/RSWC Forest Defender",
     "movement_company": "Peacock",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "lug_to_lug": 51,
     "project_status": "delivered",
     "water_resist": 100,
@@ -807,7 +853,9 @@
     "movement_id": "ST3600",
     "lift_angle": 44,
     "lift_angle_notes": "Confirmado (nominal) — Décalibre, coincide con WatchGuy para el Unitas 6497 original.",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/gamma_gibraltar",
     "pdfFolder": "HdR zines/RSWC Gamma Gibraltar",
     "movement_company": "Seagull",
@@ -843,7 +891,14 @@
     "movement_id": "DW-6900",
     "lift_angle": null,
     "lift_angle_notes": "Sin dato — DW-6900 no figura en lift angles.md; no se puede mapear inequívocamente.",
-    "complications": ["full_calendar", "chronograph", "split_time", "countdown_timer", "alarm", "hourly_signal"],
+    "complications": [
+      "full_calendar",
+      "chronograph",
+      "split_time",
+      "countdown_timer",
+      "alarm",
+      "hourly_signal"
+    ],
     "movement_company": "Casio",
     "lane_id": "otros",
     "has_zine": false,
@@ -919,7 +974,10 @@
     "movement_id": "ST-1901",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175; sin ficha propia del ST1901.",
-    "complications": ["chronograph", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/grande_epreuve",
     "pdfFolder": "HdR zines/RSWC Grande Épreuve",
@@ -958,7 +1016,10 @@
     "movement_id": "NH36A",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — igual criterio.",
-    "complications": ["date", "day"],
+    "complications": [
+      "date",
+      "day"
+    ],
     "sourceFolder": "hdr_zines_src/heian",
     "pdfFolder": "HdR zines/RSWC Heian",
     "movement_company": "Seiko",
@@ -993,7 +1054,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/kaiju",
     "pdfFolder": "HdR zines/RSWC Kaiju",
     "movement_company": "Seiko",
@@ -1029,7 +1092,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/kaiju_yuki_otoko",
     "pdfFolder": "HdR zines/RSWC Kaiju Yuki-Otoko",
     "movement_company": "Seiko",
@@ -1065,7 +1130,9 @@
     "movement_id": "ST17",
     "lift_angle": 49,
     "lift_angle_notes": "Suposición — identidad de escape con Miyota 8205/8215, mismo criterio que ST16 (evolución directa del mismo calibre).",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/majetek",
     "pdfFolder": "HdR zines/RSWC Majetek",
     "movement_company": "Seagull",
@@ -1100,14 +1167,21 @@
     "movement_id": "VS75",
     "lift_angle": null,
     "lift_angle_notes": "No aplica — movimiento de cuarzo solar, sin escape mecánico de áncora.",
-    "complications": ["chronograph", "date", "small_seconds", "24_hour_indicator"],
+    "complications": [
+      "chronograph",
+      "date",
+      "small_seconds",
+      "24_hour_indicator"
+    ],
     "chronograph_layout": "tricompax",
     "sourceFolder": "hdr_zines_src/racing",
     "pdfFolder": "HdR zines/RSWC Racing",
     "movement_company": "Seiko",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "project_status": "delivered",
     "water_resist": 100,
     "models": [
@@ -1139,7 +1213,10 @@
     "movement_id": "NH34",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — misma familia NH3x.",
-    "complications": ["gmt", "date"],
+    "complications": [
+      "gmt",
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/rex_caeli",
     "pdfFolder": "HdR zines/RSWC Rex Caeli",
     "movement_company": "Seiko",
@@ -1174,7 +1251,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/rex_maris",
     "pdfFolder": "HdR zines/RSWC Rex Maris",
     "movement_company": "Seiko",
@@ -1217,7 +1296,10 @@
     "movement_id": "6460",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — el propio proyecto lo describe como clon del ETA 2836-2 (50° confirmado).",
-    "complications": ["gmt", "date"],
+    "complications": [
+      "gmt",
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/rex_terrae",
     "pdfFolder": "HdR zines/RSWC Rex Terrae",
     "movement_company": "Hangzhou",
@@ -1293,7 +1375,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/scaphandre_i",
     "pdfFolder": "HdR zines/RSWC Scaphandre I",
     "movement_company": "Seiko",
@@ -1366,7 +1450,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/scaphandre_iii",
     "pdfFolder": "HdR zines/RSWC Scaphandre III",
     "movement_company": "Seiko",
@@ -1401,7 +1487,11 @@
     "movement_id": "SL-4601",
     "lift_angle": 52,
     "lift_angle_notes": "Suposición — identidad de escape con Peacock SL4609 (51,5° confirmado por Caliber Corner, redondeado a 52°), ambos cam-lever tipo Valjoux/ETA 7750; SL4601 descrito como clon aún más directo del 7750 que el propio SL4609.",
-    "complications": ["chronograph", "date", "day"],
+    "complications": [
+      "chronograph",
+      "date",
+      "day"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/skygraph",
     "pdfFolder": "HdR zines/RSWC Skygraph",
@@ -1445,7 +1535,10 @@
     "movement_id": "ST2836",
     "lift_angle": 50,
     "lift_angle_notes": "Suposición — coincidencia técnica con el grupo ST21/ST28 (mismo framework que ST2130, clon del 2824-2/2836-2); sin ficha propia independiente.",
-    "complications": ["date", "day"],
+    "complications": [
+      "date",
+      "day"
+    ],
     "sourceFolder": "hdr_zines_src/iberia",
     "pdfFolder": "HdR zines/RSWC Suite Iberia",
     "movement_company": "Seagull",
@@ -1480,7 +1573,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/colossus",
     "pdfFolder": "HdR zines/RSWC Super Massive Colossus",
     "movement_company": "Seiko",
@@ -1519,10 +1614,17 @@
     ],
     "lift_angle": null,
     "lift_angle_notes": "No aplica — módulo anadigi; la parte analógica es cuarzo sin escape mecánico.",
-    "complications": ["full_calendar", "chronograph", "split_time", "dual_time", "countdown_timer", "alarm"],
+    "complications": [
+      "full_calendar",
+      "chronograph",
+      "split_time",
+      "dual_time",
+      "countdown_timer",
+      "alarm"
+    ],
     "sourceFolder": "hdr_zines_src/ala14",
     "pdfFolder": "HdR zines/RSWC Super Stellar Ala 14",
-    "movement_company": "Miyota",
+    "movement_company": "SKMEI / Miyota",
     "lane_id": "rswc",
     "has_zine": true,
     "notes": "Calculated price: 283€ pack - 155€ Typhoon = 128€. Ala 14 only available as pack with Typhoon",
@@ -1552,17 +1654,28 @@
     "case_diameter": 37,
     "case_height": 11,
     "strap_width": 18,
-    "movement_type": "anadigi",
+    "movement_type": "digital",
     "movement_id": "2198",
     "lift_angle": null,
     "lift_angle_notes": "No aplica — movimiento digital, sin escape mecánico.",
-    "complications": ["full_calendar", "chronograph", "split_time", "dual_time", "countdown_timer", "alarm", "hourly_signal", "thermometer"],
+    "complications": [
+      "full_calendar",
+      "chronograph",
+      "split_time",
+      "dual_time",
+      "countdown_timer",
+      "alarm",
+      "hourly_signal",
+      "thermometer"
+    ],
     "sourceFolder": "hdr_zines_src/cosmotemp",
     "pdfFolder": "HdR zines/RSWC Super Stellar Cosmotemp",
     "movement_company": "SKMEI",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "lug_to_lug": 52,
     "project_status": "delivered",
     "water_resist": 50,
@@ -1596,13 +1709,22 @@
     ],
     "lift_angle": null,
     "lift_angle_notes": "No aplica — módulo anadigi; la parte analógica es cuarzo sin escape mecánico.",
-    "complications": ["full_calendar", "chronograph", "split_time", "dual_time", "countdown_timer", "alarm"],
+    "complications": [
+      "full_calendar",
+      "chronograph",
+      "split_time",
+      "dual_time",
+      "countdown_timer",
+      "alarm"
+    ],
     "sourceFolder": "hdr_zines_src/typhoon",
     "pdfFolder": "HdR zines/RSWC Super Stellar Typhoon",
-    "movement_company": "Miyota",
+    "movement_company": "SKMEI / Miyota",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "lug_to_lug": 52,
     "project_status": "delivered",
     "water_resist": 100,
@@ -1633,7 +1755,16 @@
     "movement_id": "SKMEI 1338",
     "lift_angle": null,
     "lift_angle_notes": "No aplica — movimiento digital, sin escape mecánico.",
-    "complications": ["full_calendar", "world_time", "dual_time", "chronograph", "split_time", "countdown_timer", "alarm", "hourly_signal"],
+    "complications": [
+      "full_calendar",
+      "world_time",
+      "dual_time",
+      "chronograph",
+      "split_time",
+      "countdown_timer",
+      "alarm",
+      "hourly_signal"
+    ],
     "sourceFolder": "hdr_zines_src/world_timer",
     "pdfFolder": "HdR zines/RSWC Super Stellar World Timer",
     "movement_company": "SKMEI",
@@ -1669,7 +1800,9 @@
     "movement_id": "NH35",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/supersharkomatic",
     "pdfFolder": "HdR zines/RSWC Supersharkomatic",
     "movement_company": "Seiko",
@@ -1708,7 +1841,9 @@
     "movement_id": "9015",
     "lift_angle": 51,
     "lift_angle_notes": "Confirmado — ficha técnica oficial Miyota.",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/takamori",
     "pdfFolder": "HdR zines/RSWC Takamori",
     "movement_company": "Miyota",
@@ -1752,18 +1887,26 @@
     "case_height": 16,
     "strap_width": null,
     "movement_type": "automatic",
-    "movement_id": ["SW200", "PT5000"],
+    "movement_id": [
+      "SW200",
+      "PT5000"
+    ],
     "lift_angle": 50,
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/the_legacy",
     "pdfFolder": "HdR zines/RSWC The Legacy",
-    "movement_company": "Sellita",
+    "movement_company": "Sellita / HK Precision Technology",
     "lane_id": "rswc",
     "has_zine": true,
     "lug_to_lug": 48.5,
     "project_status": "active",
     "water_resist": 200,
-    "models": ["Original", "Bleu Marine Nationale"]
+    "models": [
+      "Original",
+      "Bleu Marine Nationale"
+    ]
   },
   {
     "id": "typ_vii-b",
@@ -1785,10 +1928,12 @@
     "movement_id": "PT5000",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — clon dimensional 1:1 documentado del ETA 2824-2 (25,6mm/4,6mm/25 rubíes, piezas intercambiables).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/typ_vii-b",
     "pdfFolder": "HdR zines/RSWC Typ VII-B",
-    "movement_company": "Hangzhou",
+    "movement_company": "HK Precision Technology",
     "lane_id": "rswc",
     "has_zine": true,
     "project_status": "delivered",
@@ -1823,7 +1968,7 @@
     "complications": [],
     "sourceFolder": "hdr_zines_src/ume_1",
     "pdfFolder": "HdR zines/RSWC UME Tipo 1",
-    "movement_company": "Orient",
+    "movement_company": "Seiko Epson",
     "lane_id": "rswc",
     "has_zine": true,
     "project_status": "delivered",
@@ -1855,7 +2000,9 @@
     "movement_id": "NH34",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — misma familia NH3x.",
-    "complications": ["gmt"],
+    "complications": [
+      "gmt"
+    ],
     "sourceFolder": "hdr_zines_src/ume_2",
     "pdfFolder": "HdR zines/RSWC UME Tipo 2",
     "movement_company": "Seiko",
@@ -1891,14 +2038,20 @@
     "movement_id": "SL4617",
     "lift_angle": 52,
     "lift_angle_notes": "Suposición — The Gentleman Racer confirma que el SL4617 usa sistema cam-lever (framework Valjoux 7750), igual arquitectura que el SL4609 (51,5°→52° redondeado); descarta el sistema de rueda de columna del SL4801 (53°).",
-    "complications": ["chronograph", "date", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "date",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/vainqueur",
     "pdfFolder": "HdR zines/RSWC Vainqueur",
     "movement_company": "Peacock",
     "lane_id": "rswc",
     "has_zine": true,
-    "pdf_langs": ["de"],
+    "pdf_langs": [
+      "de"
+    ],
     "lug_to_lug": 46.5,
     "project_status": "delivered",
     "water_resist": 50,
@@ -1931,17 +2084,19 @@
     "hdr_link": "https://www.hablemosderelojes.com/t/115111",
     "price": 162,
     "case_diameter": 42,
-      "case_height": 10.8,
+    "case_height": 10.8,
     "strap_width": 20,
-      "lug_to_lug": 44,
+    "lug_to_lug": 44,
     "movement_type": "automatic",
     "movement_id": "PT5000",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado por identidad de escape — clon dimensional 1:1 documentado del ETA 2824-2 (25,6mm/4,6mm/25 rubíes, piezas intercambiables).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/verne",
     "pdfFolder": "HdR zines/RSWC Verne",
-    "movement_company": "Hangzhou",
+    "movement_company": "HK Precision Technology",
     "lane_id": "rswc",
     "has_zine": true,
     "project_status": "delivered",
@@ -1975,7 +2130,10 @@
     "movement_id": "46943",
     "lift_angle": 52,
     "lift_angle_notes": "Hipótesis — el propio catálogo HdR anota duda sobre el calibre exacto (46943 vs F6722/F6922); ningún calibre de esta línea tiene ángulo confirmado oficialmente, solo consenso informal de comunidad (WatchGuy, Caliber Corner).",
-    "complications": ["date", "day"],
+    "complications": [
+      "date",
+      "day"
+    ],
     "notes": "TODO: check movement_id - zine mentions F6722/F6922",
     "sourceFolder": "hdr_zines_src/ichi",
     "pdfFolder": "HdR zines/RSWF Ichi",
@@ -2012,7 +2170,9 @@
     "movement_id": "2824-2",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado — manual de servicio oficial ETA (CT_2824-2_FDE).",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "movement_company": "ETA",
     "lane_id": "otros",
     "has_zine": false,
@@ -2047,7 +2207,9 @@
     "movement_id": "8215",
     "lift_angle": 49,
     "lift_angle_notes": "Confirmado — ficha técnica oficial Miyota.",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "movement_company": "Miyota",
     "lane_id": "otros",
     "has_zine": false,
@@ -2118,7 +2280,9 @@
     "movement_id": "NH35A",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — igual criterio que NH35.",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/sevenseas",
     "pdfFolder": "HdR zines/RSWF SevenSeas",
     "movement_company": "Seiko",
@@ -2157,7 +2321,9 @@
     "movement_id": "SW200",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado — ficha técnica oficial Sellita (DocTec SW200-1), coincide con ETA 2824-2.",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/caballero",
     "pdfFolder": "HdR zines/SyS Caballero",
     "movement_company": "Sellita",
@@ -2196,7 +2362,9 @@
     "movement_id": "ST-1901",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175; sin ficha propia del ST1901.",
-    "complications": ["chronograph"],
+    "complications": [
+      "chronograph"
+    ],
     "chronograph_layout": "monocompax",
     "sourceFolder": "hdr_zines_src/competidor",
     "pdfFolder": "HdR zines/SyS Competidor",
@@ -2239,7 +2407,9 @@
     "movement_id": "ST1700",
     "lift_angle": 49,
     "lift_angle_notes": "Suposición — identidad de escape con Miyota 8205/8215, variante manual del ST1701 (mismo tren de escape, sin módulo de rotor).",
-    "complications": ["small_seconds"],
+    "complications": [
+      "small_seconds"
+    ],
     "sourceFolder": "hdr_zines_src/inmortal",
     "pdfFolder": "HdR zines/SyS Inmortal",
     "movement_company": "Seagull",
@@ -2279,7 +2449,10 @@
     "movement_id": "ST-1901",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175; sin ficha propia del ST1901.",
-    "complications": ["chronograph", "small_seconds"],
+    "complications": [
+      "chronograph",
+      "small_seconds"
+    ],
     "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/inmortal_reserva_especial",
     "pdfFolder": "HdR zines/SyS Inmortal Reserva Especial",
@@ -2321,7 +2494,9 @@
     "movement_id": "ST-1901",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175; sin ficha propia del ST1901.",
-    "complications": ["chronograph"],
+    "complications": [
+      "chronograph"
+    ],
     "chronograph_layout": "monocompax",
     "sourceFolder": "hdr_zines_src/monumental",
     "pdfFolder": "HdR zines/SyS Monumental",
@@ -2364,14 +2539,17 @@
     "movement_id": "NH36",
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + gemelo interno 4R36.",
-    "complications": ["date", "day"],
+    "complications": [
+      "date",
+      "day"
+    ],
     "sourceFolder": "hdr_zines_src/roquina",
     "pdfFolder": "HdR zines/SyS Roquina",
     "movement_company": "Seiko",
     "lane_id": "sys",
     "has_zine": true,
     "lug_to_lug": 44.6,
-     "project_status": "delivered",
+    "project_status": "delivered",
     "water_resist": 50,
     "models": [
       "Azul",
@@ -2404,7 +2582,9 @@
     "movement_id": "ST19",
     "lift_angle": 54,
     "lift_angle_notes": "Suposición — trasladado desde Seagull ST1902 (Caliber Corner), misma base de escape Venus 175.",
-    "complications": ["chronograph"],
+    "complications": [
+      "chronograph"
+    ],
     "chronograph_layout": "monocompax",
     "sourceFolder": "hdr_zines_src/viajero",
     "pdfFolder": "HdR zines/SyS Viajero",
@@ -2443,7 +2623,9 @@
     "movement_id": "2416",
     "lift_angle": null,
     "lift_angle_notes": "Sin dato — 2416 no figura en lift angles.md; no se debe extrapolar desde 2409/2415.",
-    "complications": ["date"],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/vostok_amphibia_5_6",
     "pdfFolder": "HdR zines/Vostok Amphibia 5-6",
     "movement_company": "Vostok",
@@ -2504,5 +2686,4 @@
       50
     ]
   }
-
 ]
