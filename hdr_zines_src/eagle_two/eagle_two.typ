@@ -44,14 +44,14 @@
 - Lug to lug: 51 mm
 - Material: acero quirúrgico 316L
 - Cristal: zafiro con revestimiento AR interno
-- Fondo: cristal de zafiro transparente
+- Fondo roscado con zafiro transparente
 - Movimiento: Seagull ST19 manual cronógrafo con regulación cuello de cisne
 - Esfera: negra
 - Luminoso: Superluminova C3 verde
 - Corona: firmada
 - Hermeticidad: 50 m
 - Correa: piel marrón 22 mm
-- Hebilla: firmada
+- Hebilla de acero
 - Edición limitada: 50 unidades
 
 #pagebreak()
@@ -120,7 +120,7 @@ Operación Blitz: 40.000 civiles muertos, pero la RAF se recupera.
 ///////////////////////////////////////////////////////////////////////////////
 *"NUNCA TANTOS DEBIERON TANTO A TAN POCOS"*
 
-La Luftwaffe pierde 2.265 aviones. La RAF, aunque en inferioridad, 
+Hasta mayo de 1941 la Luftwaffe pierde 2.265 aviones. La RAF 
 reconstruye sus bases. Las fábricas británicas producen más Spitfires.
 
 Hitler ve truncado su plan de invasión. Decide mirar hacia el este: 

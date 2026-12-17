@@ -30,8 +30,11 @@
 
 *ESPECIFICACIONES TÉCNICAS*
 - Modelo: Vostok Retro K43
-- Movimiento: Vostok 2415B automático
-- Caja: Acero inoxidable
+- Movimiento: Vostok 2415 automático
+- Caja: Acero inoxidable (Retro 540), 42 mm sin corona
+- Cristal: Mineral
+- Resistencia: 2 atm
+- Serie: 75 unidades numeradas para HdR
 - Corona: Tipo cebolla firmada
 - Esfera: Tipografía eslava con logo ЧЧЗ
 - Agujas: Catedral con lume tostado
@@ -47,9 +50,8 @@ Gran Guerra Patriótica, evacuación Primera Fábrica
 Relojes Moscú hacia el este. Instalación en ciudad 
 río Kama en Tatarstán.
 
-Producción relojera para Ejército Rojo. K43 representa 
-primer nombre proyecto fundacional: K por Kama, 43 
-por 1943. Factoría ЧЧЗ (Chistopolski Chasovoi 
+Producción relojera para Ejército Rojo. El K43 de 1943 
+fue el primer reloj de la factoría ЧЧЗ (Chistopolski Chasovoi 
 Zavod = Fábrica Relojes Chistopol).
 
 75 años después, HdR honra legado. Proyecto 2017 
@@ -90,9 +92,9 @@ Segundero elongado aumentado respecto modelo base.
 Proporciones balanceadas para diámetro esfera K43.
 
 Construcción robusta Vostok: tolerancia extrema 
-golpes, vibraciones, temperaturas. Movimiento 2415B 
-bidireccional. Frecuencia 19.800 A/h, 31 rubíes, 
-reserva 31 horas.
+golpes, vibraciones, temperaturas. Movimiento 2415 
+automático, sin fecha. Frecuencia 19.800 A/h, 
+31 rubíes, reserva 31 horas.
 
 #pagebreak()
 
@@ -111,22 +113,24 @@ ergonómica que coronas occidentales pequeñas.
 Correa mejorada: piel genuina alomada con hebilla 
 metal firmada Vostok. Conjunto estéticamente coherente: 
 reloj completo vintage militar auténtico. Serie 
-especial numerada individualmente trasera.
+especial numerada en la trasera.
 
 #pagebreak()
 
 *INSTRUCCIONES DE USO*
 
-*Carga automática:* Movimiento bidireccional. Llevar 
+*Carga automática:* Rotor de carga en un sentido. Llevar 
 muñeca o dar 20-30 vueltas corona. Reserva 31 horas. 
-Hacking seconds: segundera detiene al tirar corona.
+Sin parada de segundero.
 
 *Corona cebolla:* Diseño sobredimensionado facilita 
 agarre. Tirar suavemente para ajustar hora. Empujar 
 firmemente al terminar.
 
 *Ajuste hora:* Tirar corona completamente. Girar ambas 
-direcciones. Empujar cuando segundera pase por 12.
+direcciones. Empujar firmemente al terminar.
+
+*Agua:* Resiste 2 atm. Evitar baño y ducha.
 
 *Lume envejecido:* Color tostado intencional. Brillo 
 reducido respecto lume moderno. Cargar luz directa 

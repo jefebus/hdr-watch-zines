@@ -30,7 +30,7 @@
 *ESPECIFICACIONES TÉCNICAS*
 - Caja de acero 316L acabado pulido
 - Diámetro: 41mm, espesor: 15,1mm
-- Lug to lug: 48mm, anchura asas: 22mm
+- Lug to lug: 48mm, anchura asas: 20mm
 - Corona grabada de 8mm de diámetro
 - Cristal zafiro domed con AR interno
 - Bisel zafiro funcional numerado
@@ -148,8 +148,8 @@ inferior para poner a cero
 *Ajustes:* Corona en primer 
 punto: ajustar hora. 
 
-*Mantenimiento:* Resistente 50m. 
-No sumergir. Revisión cada 4-5 
+*Mantenimiento:* Resistente 100m. 
+Pulsadores siempre fuera del agua. Revisión cada 4-5 
 años. Guardar en lugar seco. La 
 correa de piel requiere cuidado 
 especial.
@@ -161,8 +161,8 @@ especial.
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
 La tapa trasera roscada con cristal de zafiro plano permite admirar 
 el calibre Seagull ST-1901, con su rueda de columnas visible. 
-Grabado con versos de Federico García Lorca sobre el toro, 
-animal mítico de la cultura española. 
+Cada traje lleva su grabado: versos de García Lorca (Tabaco), 
+la canción de El Fary (Grana) o una crítica taurina (Fortuna y Mal Fario). 
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

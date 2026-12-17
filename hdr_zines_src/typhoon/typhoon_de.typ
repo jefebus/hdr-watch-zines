@@ -41,8 +41,9 @@
 - Vollständige blaue Swiss SLN
 - Innerer Zweiweglinnet (Krone 9h)
 - Wasserdichtigkeit: 100 m (10 bar)
-- Verschraubte Krone bei 9 Uhr
-- Nylonband blau mit Titanschließe
+- Verschraubte Kronen: 9h Lünette, 3h Zeiger
+- Ohne Sekundenzeiger
+- Militär-Textilband, eigens gefertigt
 - Digitalmodul SKMEI 2049
 - Analogwerk Miyota 2035
 - Batterien: CR2025 + SR626SW
@@ -74,21 +75,18 @@ unter extremen 9G-Kräften sicherstellt.
 
 *VALIDIERUNG IM ECHTEN FLUG*
 
-Vor der Serienproduktion führte das 
-Ala 14 der spanischen Luft- und Raum-
-fahrttruppe (Stützpunkt Albacete) 
-umfangreiche Echtflugtests an Bord 
-des Eurofighter Typhoon durch.
+Vor der Serienproduktion wurden die
+zwei Samples am 31. Oktober 2025 auf
+dem Stützpunkt Albacete (Los Llanos)
+übergeben.
 
-Die Piloten setzten den Zeitmesser 
-folgenden Bedingungen aus:
-- 9G-Fliehkraftmanöver
-- Plötzliche Kabinendruckwechsel
-- Extremtemperaturen (+40°C / -50°C)
-- Konstante Vibration der EJ200-Motoren
-- Starke Sonnenstrahlung bei 11.000 m
+Am 4. November 2025 trugen die
+Piloten des Ala 14 sie bei Vorführflügen im Eurofighter Typhoon, mit
+voller Leistung (+9G / -3G). Am Tag
+danach flog der blaue Typhoon erneut.
 
-Ergebnis: Mit Auszeichnung bestanden
+Ergebnis: Test ohne jeden Zwischenfall bestanden. Der Serienboden trägt
+das Datum des Flugtests.
 
 #pagebreak()
 
@@ -154,7 +152,7 @@ EIGENSCHAFTEN
 #v(-0.5em)
 
 Das Miyota 2035 ist ein präzises Quarzwerk:
-- Höchst zuverlässiges Rotorkaliber
+- Industriestandard an Zuverlässigkeit
 - Batterietyp: SR626SW / 377
 - Laufzeit: 24–36 Monate
 - Frequenz: 32.768 Hz
@@ -178,7 +176,7 @@ WARTUNG
 #image("typhoon_back.jpeg", width: 100%, height: 50%, fit: "cover")
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-Saphirglas-Gehäuseboden.
+Verschraubter Saphirglas-Gehäuseboden.
 
 Emblem des Eurofighter-Konsortiums:
 

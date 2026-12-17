@@ -33,20 +33,20 @@
 - Movimiento Seagull TY3620-2 carga manual
 - T-Tube en la tija
 - Cristal zafiro double domed antirreflejo
-- Trasera a presión con locomotora grabada
+- Trasera atornillada, en relieve hidráulico
 - Corona tipo cebolla
-- Dial cerámico blanco perla
+- Esfera esmaltada en blanco satinado
 - Agujas azuladas Breguet
 - Subesfera de segundos a las 6
 - Correa nobuk camel 22 mm (20 mm hebilla)
-- Caja bambú con chapa numerada
+- Caja de presentación con chapa y nº de serie
 
 #pagebreak()
 
 *DESCRIPCIÓN DEL RELOJ*
 
 El Ferroviario conmemora el primer ferrocarril 
-de Iberoamérica: La Habana - Güines (Cuba, 1837).
+de Iberoamérica: La Habana - Güines (Cuba, 1837-1838).
 
 Inspirado en los relojes de bolsillo ferroviarios, 
 combina estética clásica con proporciones de pulsera 
@@ -63,8 +63,8 @@ iberoamericano.
 Diseñado por Casva (DEP), el proyecto quedó en cartera 
 6 años hasta 2020, cuando se retomó por petición popular.
 
-Edición limitada 150 unidades numeradas con chapa 
-troquelada en caja de bambú. Un homenaje que conecta 
+Edición limitada a 150 unidades, numeradas en la 
+chapa de la caja de presentación, no en el reloj. Un homenaje que conecta 
 la historia ferroviaria cubana con la pasión relojera 
 española.
 
@@ -72,10 +72,10 @@ española.
 
 *DISEÑO Y VARIANTES*
 
-Dos acabados disponibles: sand blasted (mate cepillado) 
+Dos acabados disponibles: sand blasted (arenado mate) 
 que evita reflejos, o pulido brillante elegante.
 
-Dial cerámico blanco perla con agujas azuladas tipo 
+Esfera esmaltada blanca con agujas azuladas tipo 
 Breguet, símbolo de alta relojería. Cristal zafiro 
 double domed aporta profundidad vintage.
 
@@ -94,7 +94,7 @@ horarios con exactitud para evitar colisiones.
 
 Este reloj rinde homenaje a esa tradición. El calibre 
 de carga manual recuerda aquellos legendarios timepieces. 
-La trasera con locomotora grabada conecta la historia 
+La trasera con el trazado de la vía conecta la historia 
 ferroviaria cubana con la pasión relojera española.
 
 #pagebreak()
@@ -121,10 +121,10 @@ impactos. Limpia con microfibra.
 #image("ferroviario_back.jpeg", width: 100%, height: 50%, fit: "cover")
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-La trasera a presión presenta un relieve hidráulico con locomotora 
-grabada, homenaje al primer ferrocarril iberoamericano La Habana - 
-Güines (1837). Edición limitada 150 unidades numeradas con 
-chapa troquelada. 
+La trasera atornillada presenta un relieve hidráulico con el trazado de 
+la línea La Habana - Güines, vías a los lados y el año 1838, 
+homenaje al primer ferrocarril iberoamericano. Edición limitada 
+a 150 unidades. 
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

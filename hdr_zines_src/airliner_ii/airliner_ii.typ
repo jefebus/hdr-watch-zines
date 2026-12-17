@@ -34,8 +34,8 @@
 - *Caja:* Acero 316L de 40.5 mm
 - *Espesor:* 13.5 mm
 - *Cristal:* Zafiro con lupa y AR
-- *Bisel:* Cerámico bidireccional
-- *Esfera:* Enamel verde/negro
+- *Bisel:* Cerámico bidireccional verde/negro
+- *Esfera:* Enamel negra
 - *Lume:* BGW-9 azul
 - *Movimiento:* Hangzhou 6460 GMT
 - *Hermeticidad:* 200 metros
@@ -61,11 +61,11 @@ Limitadísima edición 30 ejemplares por ruptura stock combinación verde/negro 
 // Page 4 - Design Evolution
 *EVOLUCIÓN ESTÉTICA*
 
-*Esfera Enamel:* Acabado esmaltado alta calidad. Combinación verde/negro única.
+*Esfera Enamel:* Acabado esmaltado negro. «Airliner II» en verde, a juego con bisel y aguja GMT.
 
 *Lupa Cyclops:* Cristal zafiro con lupa sobre fecha. AR interno incoloro. Homenaje estética clásica GMT Master.
 
-*Bisel Cerámico:* Bidireccional cerámico negro. Mayor resistencia rayones que zafiro modelo anterior.
+*Bisel Cerámico:* Bidireccional, 24 horas, verde y negro. Tacto duro y alineación perfecta. El Airliner original lo llevaba de zafiro.
 
 Calidad piezas San Martin con montaje Astar garantizan miniproyecto hacer afición.
 #pagebreak()
@@ -93,7 +93,7 @@ Cierre desplegable firmado. Acabados pulido/cepillado alternados.
 
 *1. Desenroscar corona:* Girar antihorario hasta libre.
 
-*2. Hora referencia (pos. 2):* Tirar corona máximo (2 clics). Segundero para. Girar: mueven minutero, horaria y GMT juntas. Dejar GMT en UTC/huso referencia.
+*2. Hora referencia (pos. 2):* Tirar corona máximo (2 clics). Segundero para. Girar: mueven minutero, horaria y GMT juntas.
 
 *3. Ajustar solo GMT (pos. 1):* Empujar corona un clic. Girar antihorario: GMT salta horas sin mover minutero. Colocar GMT en segundo huso deseado.
 

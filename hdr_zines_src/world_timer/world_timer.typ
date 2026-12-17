@@ -32,9 +32,9 @@
 
 - Acero 316L grado suizo
 - Cristal zafiro con AR interno
-- Tapa trasera roscada grabada
+- Trasera grabada con 4 tornillos
 - 5 ATM (50 metros)
-- Correa acero con ajuste rápido
+- Brazalete macizo, cierre tipo Citizen
 - Módulo digital SKMEI 1338
 - Funciones:
   - Hora 12/24H con calendario
@@ -186,9 +186,9 @@ MANTENIMIENTO
 })
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-La tapa trasera roscada de acero presenta grabado inspirado en 
-mapas antiguos y las rutas de exploración. Un tributo a los 
-viajeros que llevaron los World Timer por todo el planeta.
+Trasera atornillada con el mapamundi y el lema «The world in
+your hands, time on your wrist». Un tributo a los viajeros
+que llevaron los World Timer por todo el planeta.
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

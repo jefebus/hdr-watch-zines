@@ -54,9 +54,9 @@ En 1939 llegó la ocupación alemana. Muchos pilotos escaparon al exilio para co
 
 Los pilotos checoslovacos demostraron valor excepcional en la defensa del Reino Unido contra la Luftwaffe en 1940.
 
-El Escuadrón 312 se formó el 29 de junio de 1941 en Duxford. Pilotaban Hurricane y Spitfire, distinguiéndose por su agresividad y destreza en combate.
+El Escuadrón 312 se formó el 29 de agosto de 1940 en Duxford. Pilotaban Hurricane y Spitfire, distinguiéndose por su agresividad y destreza en combate.
 
-Josef František logró más de 17 derribos confirmados. Karel Kuttelwascher consiguió 18 victorias en misiones nocturnas con el Mosquito.
+Josef František, con el escuadrón polaco 303, logró 17 derribos. Karel Kuttelwascher consiguió 18 victorias en misiones nocturnas de intrusión con el Hurricane.
 
 Su contribución fue fundamental para la victoria aliada.
 #pagebreak()

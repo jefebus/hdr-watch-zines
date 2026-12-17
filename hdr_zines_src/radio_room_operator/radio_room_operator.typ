@@ -99,8 +99,9 @@ El diseño del dial siguió los códigos clásicos de los
 relojes de operador: números grandes y legibles, alto 
 contraste, agujas distintivas tipo dardo.
 
-Escala de minutos periférica con segmentos coloreados 
-para facilitar la lectura rápida de intervalos. 
+Sectores coloreados en la escala de minutos: marcan 
+los periodos de silencio radio (minutos 15-18 y 45-48, 
+y 00-03 y 30-33) para escuchar llamadas de socorro. 
 Números arábigos en posiciones principales.
 
 Fabricado en Suiza según especificaciones del foro. 

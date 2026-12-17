@@ -42,16 +42,19 @@ arenada, molde propio Astar
 *Cristal:* Zafiro con triple 
 antireflejo interior
 
-*Bisel:* Cerámico
+*Bisel:* Cerámico, escala 12 h
 
-*Movimiento:* Orient YN55A 
-automático
+*Movimiento:* Epson YN55A
+automático (base Orient F6722)
+
+*Calendario:* Fecha a las 6
 
 *Resistencia agua:* 200m/20bar
 
 *Corona:* Roscada
 
-*Tapa:* Roscada
+*Tapa:* Roscada, grabada con
+el lema de la UME
 
 *Correa:* NATO 20mm
 
@@ -87,11 +90,11 @@ mar y aire.
 Cuenta con personal altamente 
 capacitado en áreas como:
 
-- Rescate y salvamento
-- Atención médica de emergencia
-- Desactivación de explosivos
-- Transporte y logística
-- Lucha contra incendios
+- Incendios forestales
+- Inundaciones y temporales
+- Terremotos y erupciones
+- Búsqueda y rescate
+- Riesgos tecnológicos y NBQR
 
 Su despliegue puede llevarse 
 a cabo en cualquier punto del 
@@ -102,7 +105,7 @@ de ayuda humanitaria.
 Especialmente recordadas son 
 sus actuaciones en la borrasca 
 Filomena, la operación 
-volcánica de La Palma en 2022 
+volcánica de La Palma en 2021
 y el terremoto de Turquía.
 #pagebreak()
 
@@ -133,42 +136,45 @@ distraigan.
 
 *REFERENCIAS HISTÓRICAS*
 
-Este diseño se inspira en 
-los grandes relojes militares 
-de la Segunda Guerra Mundial 
-y de las décadas de los 60 
-y 70, que demostraron su 
-valía tras múltiples años 
-de servicio.
+Este diseño se inspira en
+el Benrus Type I, el reloj de
+buceo y campaña que el
+ejército de EE. UU. encargó
+según la norma MIL-W-50717
+y que se fabricó entre 1972
+y 1980.
 
-Hemos llevado estos 
-magníficos militares de época 
-a nuestros tiempos para que 
-estén a la altura de una 
-unidad moderna y 
-especializada como es la UME.
+La «Clase A» de la tapa
+recuerda a la versión con
+índices luminosos de aquel
+reloj, entonces de tritio.
 
-La caja arenada, el bisel 
-cerámico y las agujas tipo 
-espada combinan tradición 
-con tecnología actual.
+Hemos llevado este militar
+de época a nuestros tiempos
+para que esté a la altura de
+una unidad moderna y
+especializada como la UME.
 #pagebreak()
 
 
 *INSTRUCCIONES DE USO*
 
 *Carga del movimiento:*
-El calibre Orient YN55A es 
-automático. Se carga con el 
-movimiento de la muñeca. 
-También puede cargarse 
-manualmente girando la corona 
-en posición normal.
+El calibre Epson YN55A es
+automático. Se carga con el
+movimiento de la muñeca.
+También puede cargarse
+manualmente girando la corona
+desenroscada, sin tirar de ella.
+
+*Ajuste de fecha:*
+Desenroscar la corona y tirar
+a la primera posición.
 
 *Ajuste de hora:*
-Desenroscar la corona, tirar 
-a segunda posición y ajustar 
-la hora. Volver a enroscar.
+Tirar a la segunda posición
+(el segundero se detiene) y
+ajustar. Volver a enroscar.
 
 *Mantenimiento:*
 Limpiar con paño húmedo. 

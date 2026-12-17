@@ -37,8 +37,8 @@
 - Resistencia: 20 ATM (200m)
 - Corona: A rosca
 - Correa: NATO o acero
-- Diales: 37 rojos, 17 azules, 15 negros
-- Serie: 69 unidades total
+- Diales: rojo, azul (con onda roja) o negro
+- Serie: 249 relojes entre AM420 y AMM710
 - Proyecto: 50 Aniversario Vostok 5/6
 
 #pagebreak()
@@ -69,34 +69,32 @@ conmemorar el 50 aniversario de la misión Vostok 5/6
 (1963-2013). El diseño del dial se inspira en los 
 sellos de correos conmemorativos emitidos por la URSS.
 
-Producción sobre base Vostok Amphibian AM 420, el diver 
-clásico de 39mm. Tres acabados de dial diferentes: 
-37 unidades en rojo vibrante, 17 en azul profundo, 
-y 15 en negro clásico. Total 69 unidades.
+Producción sobre el Vostok Amphibian AM 420 (85 €) y 
+el Amphibian Ministry AMM 710 «new bezel» (95 €). 
+Tres diales: rojo, azul con onda roja y negro. 
+Proyecto conjunto con WUS y FdR: 249 relojes.
 
 Fabricación coordinada con factoría Chistopol mediante 
 distribuidor oficial. Cada dial reproduce elementos 
-de la iconografía espacial soviética. Proyecto 
-íntegramente HdR.
+de la iconografía espacial soviética. Idea de 
+Michele (WUS), diseño y coordinación de HdR.
 
 #pagebreak()
 
 *MODELO AM-420*
 
 El Amphibian AM-420 es el diver clásico de Vostok. 
-Caja característica cushion de 39mm, diseño atemporal 
-desde los años 60. Sin bisel externo, cristal plexiglás 
-abombado resistente a presión extrema.
+Caja redonda de 39mm, diseño atemporal desde los 
+años 60. Bisel giratorio y cristal plexiglás abombado 
+que la presión del agua aprieta contra la junta.
 
 Movimiento Vostok 2416 automático con 31 rubíes. 
-Carga bidireccional, frecuencia 19.800 A/h, reserva 
-31 horas. Construcción robusta típica soviética: 
-tolerancia a temperaturas extremas -40°C a +60°C.
+Carga en un sentido, frecuencia 19.800 A/h, reserva 
+31 horas. Construcción robusta típica soviética.
 
 Corona a rosca característica de Vostok con sistema 
 de compresión único patentado. A mayor profundidad, 
-mayor hermeticidad. Tecnología soviética ingeniosa 
-que desafía convenciones occidentales.
+mayor hermeticidad.
 
 #pagebreak()
 
@@ -122,8 +120,8 @@ legado espacial perpetuado mediante manufactura rusa.
 *INSTRUCCIONES DE USO*
 
 *Carga automática:* Llevar en muñeca o dar 20-30 vueltas 
-corona sentido horario. Reserva 31 horas. Carga 
-bidireccional mediante movimiento del brazo.
+corona sentido horario. Reserva 31 horas. El rotor 
+carga en un solo sentido.
 
 *Corona a rosca:* Desenroscar girando sentido antihorario 
 hasta liberar. Tirar suavemente para ajustar fecha/hora. 

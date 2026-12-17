@@ -5,8 +5,8 @@
     "brand": "Agat",
     "model": "194 4C / 195 4C",
     "emoji": "⌚",
-    "year": 2013,
-    "month": 3,
+    "year": 2014,
+    "month": 11,
     "description_es": "Proyecto Agat / HdR con Zlatoust. Edición limitada a 25 unidades de relojes rusos clásicos de buceo (194 4C manual y 195 4C automático).",
     "description_de": "Agat / HdR Projekt mit Zlatoust. Limitierte Auflage von 25 Einheiten klassischer russischer Taucheruhren (194 4C manuell und 195 4C automatisch).",
     "description_en": "Agat / HdR project with Zlatoust. Limited edition of 25 units of classic Russian diver watches (194 4C manual and 195 4C automatic).",
@@ -30,7 +30,7 @@
     "has_zine": true,
     "_comment_project_status": "Valores válidos de project_status: active, payment, prototyping, production, in_delivery y delivered.",
     "project_status": "delivered",
-    "water_resist": 200,
+    "water_resist": 100,
     "models": [
       "Manual",
       "Automático"
@@ -91,10 +91,10 @@
     "description_de": "Professionelle Taucheruhr mit COSC-Zertifizierung. Sieben Jahre Entwicklung gipfeln in einer Swiss Made 300m-Uhr mit Saphirlünette, limitiert auf 200 Einheiten. Das ehrgeizigste HdR-Projekt",
     "description_en": "Professional diver watch with COSC certification. Seven years of development culminate in a Swiss Made 300m watch with sapphire bezel, limited to 200 units. HdR's most ambitious project",
     "hdr_link": "https://www.hablemosderelojes.com/t/105642",
-    "price": null,
-    "case_diameter": 44,
+    "price": 1070,
+    "case_diameter": 42.5,
     "case_height": 12.7,
-    "strap_width": 20,
+    "strap_width": 22,
     "movement_type": "automatic",
     "movement_id": "A10",
     "lift_angle": 47,
@@ -105,7 +105,7 @@
     "movement_company": "Soprod",
     "lane_id": "otros",
     "has_zine": true,
-    "notes": "Grand Belize Candino COSC certified, 7-year project. Price not found in thread 105642",
+    "notes": "Grand Belize Candino COSC certified, 7-year project.",
     "project_status": "delivered",
     "water_resist": 300,
     "models": [
@@ -203,7 +203,7 @@
     "description_de": "Medizinischer Chronograph mit Pulsmesser-Skalen. ST-1901 Bicompax-Werk",
     "description_en": "Medical chronograph with pulsometer scales. ST-1901 bicompax movement",
     "hdr_link": "https://www.hablemosderelojes.com/t/89777",
-    "price": 350,
+    "price": 295,
     "case_diameter": 42,
     "lug_to_lug": 49,
     "case_height": 12.0,
@@ -262,7 +262,7 @@
     "has_zine": true,
     "lug_to_lug": 44,
     "project_status": "delivered",
-    "water_resist": 100,
+    "water_resist": null,
     "models": [
       "Dial champán",
       "Dial negro"
@@ -460,7 +460,7 @@
     "pdf_langs": [
       "de"
     ],
-    "notes": "Case measures 45mm tip-to-tip, 43.5mm at center; 15mm thick including crystal. Reservations open until 2026-07-26; units below are the 100/100 production targets from the official announcement (post #800 by Gasparacha, 2026-07-18), not final delivered figures.",
+    "notes": "Case measures 45mm tip-to-tip, 43.5mm at center; 15mm thick including crystal.",
     "project_status": "prototyping",
     "water_resist": 300,
     "models": [
@@ -673,7 +673,7 @@
     "emoji": "⚔️🏅",
     "year": 2022,
     "month": 5,
-    "description_es": "Homenaje a la unidad militar de élite de 15 miembros. Diseño táctico con acabado militar",
+    "description_es": "Reloj del 15 aniversario de HdR: homenaje a los Dirty Dozen británicos de la 2GM, con versión Afrika Korps",
     "description_de": "Hommage an die militärische Elite-Einheit von 15 Mitgliedern. Taktisches Design mit militärischem Finish",
     "description_en": "Tribute to the elite military unit of 15 members. Tactical design with military finish",
     "hdr_link": "https://www.hablemosderelojes.com/t/224474",
@@ -1046,7 +1046,7 @@
     "description_de": "Hommage an Godzilla und japanische Kaiju-Filme. Taucheruhr mit Tokio-Skyline auf der Rückseite und Nietzsche-Zitat",
     "description_en": "Tribute to Godzilla and Japanese kaiju cinema. Diver watch with Tokyo skyline on caseback and Nietzsche quote",
     "hdr_link": "https://www.hablemosderelojes.com/t/227991",
-    "price": 151,
+    "price": 144,
     "case_diameter": 45.5,
     "case_height": 13.7,
     "strap_width": 22,
@@ -1069,7 +1069,7 @@
       ""
     ],
     "units": [
-      63
+      50
     ]
   },
   {
@@ -1141,9 +1141,11 @@
     "project_status": "delivered",
     "water_resist": 100,
     "models": [
+      "Piloto Checo",
       "Escuadrón 312"
     ],
     "units": [
+      50,
       50
     ]
   },
@@ -1160,9 +1162,9 @@
     "description_en": "Two solar chronographs in one: Karusell Racing honors the Nürburgring circuit and 1968 German GP. Moeris Lacus Space celebrates ESA's ExoMars missions.",
     "hdr_link": "https://www.hablemosderelojes.com/t/230699",
     "price": 132,
-    "case_diameter": 42,
+    "case_diameter": 42.5,
     "case_height": 13.0,
-    "strap_width": 22,
+    "strap_width": 20,
     "movement_type": "solar",
     "movement_id": "VS75",
     "lift_angle": null,
@@ -1288,7 +1290,7 @@
     "description_de": "Entdecker GMT-Uhr. Zwei Versionen: North Pole (schwarz, grünes Lumen) und South Pole (weiß, blaues Lumen). Hommage an Eisbär und Kaiserpinguin. HZ 6460 GMT, 39mm, 200m.",
     "description_en": "Explorer GMT watch. Two versions: North Pole (black, green lume) and South Pole (white, blue lume). Tribute to the polar bear and emperor penguin. HZ 6460 GMT, 39mm, 200m.",
     "hdr_link": "https://www.hablemosderelojes.com/t/226214",
-    "price": 240,
+    "price": 246,
     "case_diameter": 39,
     "case_height": 12.5,
     "strap_width": 20,
@@ -1324,7 +1326,7 @@
     "model": "Salto de Fe",
     "emoji": "🐕",
     "year": 2023,
-    "month": 4,
+    "month": 8,
     "description_es": "El proyecto más secreto de HdR. Guau guau guau guau guau",
     "description_de": "Das geheimste HdR-Projekt. Wau wau wau wau wau",
     "description_en": "The most secret HdR project. Woof woof woof woof woof",
@@ -1438,7 +1440,7 @@
     "year": 2023,
     "month": 3,
     "category": "diver",
-    "description_es": "Tercera entrega de la saga Scaphandre, homenaje a la exploración submarina y al legado de Cousteau. Caja Turtle 44mm, 1200m, NH35, bisel cerámico azul, lumen BGW9, brazalete Superengineer y dos correas de goma. Inspirado en el Steeldive SD1985.",
+    "description_es": "Tercera entrega de la saga Scaphandre, homenaje a la exploración submarina y al legado de Cousteau. Caja cojín 44mm, 1200m, NH35, bisel cerámico, lumen BGW9, brazalete Superengineer y dos correas de goma. Inspirado en el Steeldive SD1985.",
     "description_de": "Dritter Teil der Scaphandre-Saga, Hommage an die Unterwasserforschung und Cousteaus Vermächtnis. Turtle-Gehäuse 44mm, 1200m, NH35, blaue Keramiklünette, BGW9-Lume, Superengineer-Armband und zwei Gummibänder. Inspiriert von der Steeldive SD1985.",
     "description_en": "Third chapter of the Scaphandre saga, tribute to underwater exploration and Cousteau's legacy. Turtle case 44mm, 1200m, NH35, blue ceramic bezel, BGW9 lume, Superengineer bracelet and two rubber straps. Inspired by Steeldive SD1985.",
     "hdr_link": "https://www.hablemosderelojes.com/t/230369",
@@ -1550,7 +1552,7 @@
       ""
     ],
     "units": [
-      43
+      47
     ]
   },
   {
@@ -1561,7 +1563,7 @@
     "emoji": "🦣",
     "year": 2024,
     "month": 6,
-    "description_es": "El cronógrafo más grande y robusto de la colección RSWC. Inspirado en la fuerza y resistencia de los colosos, edición limitada con movimiento mecánico de alta precisión.",
+    "description_es": "Diver extremo que inaugura la línea Super Massive de RSWC: 46,5 mm, 10.000 m, NH35 y esfera y agujas diseñadas desde cero. Inspirado en la leyenda del Faro de Alejandría y el coloso del abismo.",
     "description_de": "Der größte und robusteste Chronograph der RSWC-Kollektion. Inspiriert von der Kraft und Ausdauer der Kolosse, limitierte Edition mit hochpräzisem mechanischem Werk.",
     "description_en": "The largest and most robust chronograph in the RSWC collection. Inspired by the strength and endurance of colossi, limited edition with high-precision mechanical movement.",
     "hdr_link": "https://www.hablemosderelojes.com/t/245703",
@@ -1646,15 +1648,15 @@
     "emoji": "🌡️",
     "year": 2024,
     "month": 9,
-    "description_es": "Primer digital RSWC con termómetro (-10°C/+50°C) y cronógrafo a 1/1000 seg. Homenaje a los Casio clásicos con cristal de zafiro y acero grado suizo",
+    "description_es": "Primer digital RSWC con termómetro (-10°C/+50°C) y cronógrafo a 1/1000 seg. Homenaje al Citizen Ana-Digi-Temp con cristal de zafiro y acero grado suizo",
     "description_de": "Erste RSWC Digital mit Thermometer (-10°C/+50°C) und 1/1000 Sek. Chronograph. Hommage an klassische Casio mit Saphirglas und Swiss-Grade-Stahl",
     "description_en": "First RSWC digital with thermometer (-10°C/+50°C) and 1/1000 sec chronograph. Tribute to classic Casio with sapphire crystal and Swiss-grade steel",
     "hdr_link": "https://www.hablemosderelojes.com/t/249259",
     "price": 105,
     "case_diameter": 37,
-    "case_height": 11,
+    "case_height": 10.7,
     "strap_width": 18,
-    "movement_type": "digital",
+    "movement_type": "anadigi",
     "movement_id": "2198",
     "lift_angle": null,
     "lift_angle_notes": "No aplica — movimiento digital, sin escape mecánico.",
@@ -1788,24 +1790,24 @@
     "emoji": "🦈",
     "year": 2024,
     "month": 5,
-    "description_es": "Diver vintage cushion 44mm con estética retro de los años 70",
+    "description_es": "Diver de 41 mm homenaje al reloj del oceanógrafo de la película de tiburones de 1975, con o sin cyclops. PT5000, 200 m.",
     "description_de": "Vintage Cushion Taucheruhr 44mm mit Retro-Ästhetik der 70er",
     "description_en": "Vintage cushion diver 44mm with 70s retro aesthetic",
     "hdr_link": "https://www.hablemosderelojes.com/t/244542",
     "price": 220,
-    "case_diameter": 44,
+    "case_diameter": 41,
     "case_height": 13.3,
     "strap_width": 22,
     "movement_type": "automatic",
-    "movement_id": "NH35",
-    "lift_angle": 53,
+    "movement_id": "PT5000",
+    "lift_angle": 50,
     "lift_angle_notes": "Confirmado por doble fuente — manual TMI/Seiko + ficha del gemelo interno 4R35 (Mizeni).",
     "complications": [
       "date"
     ],
     "sourceFolder": "hdr_zines_src/supersharkomatic",
     "pdfFolder": "HdR zines/RSWC Supersharkomatic",
-    "movement_company": "Seiko",
+    "movement_company": "HK Precision Technology",
     "lane_id": "rswc",
     "has_zine": true,
     "lug_to_lug": 46.5,
@@ -1829,14 +1831,14 @@
     "year": 2026,
     "month": 4,
     "category": "diver",
-    "description_es": "Homenaje a Saigō Takamori, el último samurái, por el 19º aniversario de HdR. Diver 200m en cinco variantes: Murasaki, Aiiro, Akoya, Tsukimi y Bushidō",
+    "description_es": "Homenaje a Saigō Takamori, el último samurái, por el 19º aniversario de HdR. Diver 200m en seis variantes: Murasaki, Aiiro, Akoya, Tsukimi, Bushidō y Kiiro",
     "description_de": "Hommage an Saigō Takamori, den letzten Samurai, zum 19. Jubiläum von HdR. 200m-Taucheruhr in fünf Varianten: Murasaki, Aiiro, Akoya, Tsukimi und Bushidō",
     "description_en": "Tribute to Saigō Takamori, the last samurai, for HdR's 19th anniversary. 200m diver in five variants: Murasaki, Aiiro, Akoya, Tsukimi and Bushidō",
     "hdr_link": "https://www.hablemosderelojes.com/t/274977",
     "price": 207,
-    "case_diameter": 43.8,
+    "case_diameter": 41,
     "case_height": 11.8,
-    "strap_width": 22,
+    "strap_width": 20,
     "movement_type": "automatic",
     "movement_id": "9015",
     "lift_angle": 51,
@@ -1849,7 +1851,7 @@
     "movement_company": "Miyota",
     "lane_id": "rswc",
     "has_zine": true,
-    "lug_to_lug": 48,
+    "lug_to_lug": 48.5,
     "project_status": "prototyping",
     "water_resist": 200,
     "models": [
@@ -1923,7 +1925,7 @@
     "price": 227,
     "case_diameter": 45,
     "case_height": null,
-    "strap_width": 20,
+    "strap_width": 22,
     "movement_type": "automatic",
     "movement_id": "PT5000",
     "lift_angle": 50,
@@ -1965,7 +1967,9 @@
     "movement_id": "YN55A",
     "lift_angle": 52,
     "lift_angle_notes": "Hipótesis — Caliber Corner lo marca explícitamente «needs confirmed»; valor de consenso comunitario, no ficha oficial de Orient.",
-    "complications": [],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/ume_1",
     "pdfFolder": "HdR zines/RSWC UME Tipo 1",
     "movement_company": "Seiko Epson",
@@ -2001,7 +2005,8 @@
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — misma familia NH3x.",
     "complications": [
-      "gmt"
+      "gmt",
+      "date"
     ],
     "sourceFolder": "hdr_zines_src/ume_2",
     "pdfFolder": "HdR zines/RSWC UME Tipo 2",
@@ -2084,8 +2089,8 @@
     "hdr_link": "https://www.hablemosderelojes.com/t/115111",
     "price": 162,
     "case_diameter": 42,
-    "case_height": 10.8,
-    "strap_width": 20,
+    "case_height": 11,
+    "strap_width": 13,
     "lug_to_lug": 44,
     "movement_type": "automatic",
     "movement_id": "PT5000",
@@ -2134,7 +2139,6 @@
       "date",
       "day"
     ],
-    "notes": "TODO: check movement_id - zine mentions F6722/F6922",
     "sourceFolder": "hdr_zines_src/ichi",
     "pdfFolder": "HdR zines/RSWF Ichi",
     "movement_company": "Orient",
@@ -2316,8 +2320,8 @@
     "case_height": 13.2,
     "case_shape": "square",
     "lug_to_lug": 46,
-    "strap_width": 20,
-    "movement_type": "manual",
+    "strap_width": 22,
+    "movement_type": "automatic",
     "movement_id": "SW200",
     "lift_angle": 50,
     "lift_angle_notes": "Confirmado — ficha técnica oficial Sellita (DocTec SW200-1), coincide con ETA 2824-2.",
@@ -2365,7 +2369,7 @@
     "complications": [
       "chronograph"
     ],
-    "chronograph_layout": "monocompax",
+    "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/competidor",
     "pdfFolder": "HdR zines/SyS Competidor",
     "movement_company": "Seagull",
@@ -2442,7 +2446,7 @@
     "description_en": "Manual-wind chronograph with ST-1901 caliber (final series)",
     "hdr_link": "https://www.hablemosderelojes.com/t/254231",
     "price": 250,
-    "case_diameter": 40,
+    "case_diameter": 41,
     "case_height": 14.7,
     "strap_width": 20,
     "movement_type": "manual",
@@ -2531,10 +2535,10 @@
     "description_de": "Hommage an das spanische Kino der 70er mit facettiertem Glas",
     "description_en": "Tribute to 70s Spanish cinema with faceted crystal",
     "hdr_link": "https://www.hablemosderelojes.com/t/270403",
-    "price": 218,
+    "price": 215,
     "case_diameter": 40.5,
     "case_height": 15.3,
-    "strap_width": 22,
+    "strap_width": 20,
     "movement_type": "automatic",
     "movement_id": "NH36",
     "lift_angle": 53,
@@ -2550,7 +2554,7 @@
     "has_zine": true,
     "lug_to_lug": 44.6,
     "project_status": "delivered",
-    "water_resist": 50,
+    "water_resist": 100,
     "models": [
       "Azul",
       "Verde",
@@ -2570,7 +2574,7 @@
     "emoji": "🚗",
     "year": 2025,
     "month": 1,
-    "description_es": "Cronógrafo ST-1901 panda vintage. Bisel de zafiro con ciudades españolas. Homenaje al espíritu viajero en Renault 4 por las carreteras nacionales.",
+    "description_es": "Cronógrafo ST-1901 panda vintage. Bisel worldtimer de zafiro con destinos del mundo en español. Homenaje al espíritu viajero en Renault 4 por las carreteras nacionales.",
     "description_de": "ST-1901 Vintage Panda-Chronograph. Saphirlünette mit spanischen Städten. Hommage an den Reisegeist im Renault 4 auf den Nationalstraßen.",
     "description_en": "ST-1901 vintage panda chronograph. Sapphire bezel with Spanish cities. Tribute to the traveling spirit in a Renault 4 on national roads.",
     "hdr_link": "https://www.hablemosderelojes.com/t/254341",
@@ -2609,7 +2613,7 @@
     "model": "Amphibia 5/6",
     "emoji": "🚀",
     "year": 2012,
-    "month": 10,
+    "month": 12,
     "category": "diver",
     "description_es": "Proyecto homenaje 50 aniversario misión Vostok 5/6 (1963-2013). Vostok Amphibian AM 420 con diseño de dial inspirado en sellos postales conmemorativos soviéticos. 69 unidades: 37 rojos, 17 azules, 15 negros.",
     "description_de": "Hommage-Projekt zum 50. Jahrestag der Vostok 5/6 Mission (1963-2013). Vostok Amphibian AM 420 mit Zifferblatt-Design inspiriert von sowjetischen Gedenkbriefmarken. 69 Einheiten: 37 rote, 17 blaue, 15 schwarze.",
@@ -2666,8 +2670,8 @@
     "price": 172,
     "case_diameter": 42,
     "case_height": 12.0,
-    "strap_width": null,
-    "movement_type": "manual",
+    "strap_width": 20,
+    "movement_type": "automatic",
     "movement_id": "2415",
     "lift_angle": 42,
     "lift_angle_notes": "Confirmado — 17jewels.info; la entrada Vostok 2409/2415 documenta 42° para ambos calibres.",
@@ -2678,12 +2682,12 @@
     "lane_id": "otros",
     "has_zine": true,
     "project_status": "delivered",
-    "water_resist": 200,
+    "water_resist": 20,
     "models": [
       ""
     ],
     "units": [
-      50
+      75
     ]
   }
 ]

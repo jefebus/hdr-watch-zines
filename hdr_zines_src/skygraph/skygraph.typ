@@ -116,7 +116,7 @@ completa.
 
 El original Seiko 6139 ya no 
 se fabrica. Peacock, reputado 
-fabricante, modificó 200 
+fabricante, modificó sus 
 calibres SL-4601 (base 
 Valjoux) especialmente para 
 nosotros.
@@ -190,7 +190,7 @@ cambiar la fecha entre 9pm y 3am.
 corona a las 9, tirar y girar. 
 
 *Mantenimiento:* Resistente 
-100m. Enjuagar tras agua 
+70m (oficial). Enjuagar tras agua 
 salada. Servicio cada 4-5 años.
 
 #pagebreak()

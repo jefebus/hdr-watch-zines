@@ -37,7 +37,7 @@
 - Saphirglas mit Antireflexbeschichtung
 - Kaliber: Peacock SL4617, Automatikwerk mit 28.800 Halbschwingungen pro Stunde
 - Chronograph, Datumsanzeige bei 6 Uhr 
--Leuchtmasse auf Indizes und Zeigern. C3-Zeiger / BGW9-Markierungsindizes
+- Leuchtmasse auf Indizes und Zeigern. C3-Zeiger / BGW9-Markierungsindizes
 - Wasserdichtigkeit: 50 Meter
 - Gewicht: 120 Gramm
 
@@ -73,7 +73,7 @@ Inspiriert von mediterraner Gelassenheit.
 *Rosso Italia (Lim. 39 St)*\ 
 Eine Hommage an die legendäre Farbe der Formel 1.
 
-*Nanoblau/Gelb (Lim. 70 St.)*\ 
+*Bleu de France (Blau/Gelb) (Lim. 70 St.)*\ 
 Eine Sonderedition, die an epische Duelle erinnert. Legendäre Rivalitäten, in Stahl verewigt.
 
 #pagebreak()
@@ -87,7 +87,7 @@ Leidenschaft für Exzellenz in Stahl und mechanischen Uhrwerken.
 
 Jedes Detail spiegelt dieses Streben wider: automatischer Chronograph, 
 zweiteiliges Gehäuse, Saphirglas. Die Sonderfarben – Rosso Italia und 
-Nano Blue/Yellow – sind eine Hommage an die legendären Rivalitäten der 
+Bleu de France – sind eine Hommage an die legendären Rivalitäten der 
 Formel 1. Eine Uhr, die Geschwindigkeit feiert und ihr Erbe respektiert.
 
 #pagebreak()

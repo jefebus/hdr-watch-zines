@@ -49,8 +49,8 @@
 
 El Vainqueur presenta una caja cuadrada de 39 milímetros 
 de lado con acabado en acero inoxidable 316 bicomponente. 
-Su espesor en su marte más gruesaes de 16,6 milímetros. 
-Los 46,5 milímetros de altura lo hacen llevable para muchas muñecas.
+Su espesor en su parte más gruesa es de 16,6 milímetros. 
+Los 46,5 milímetros de asa a asa lo hacen llevable para muchas muñecas.
 
 La esfera cuenta con subesferas que albergan el segundero del reloj 
 a las 9 y el subcronógrafos de 30 minutos a las 3. 
@@ -75,7 +75,7 @@ Inspirado en la serenidad mediterránea.
 *Rosso Italia: (39 uds.)*\ 
 Homenaje al color legendario de la Fórmula 1.
 
-*Azul/Amarillo Nano: (70 uds.)*\ 
+*Bleu de France (azul/amarillo): (70 uds.)*\ 
 Edición especial que evoca duelos épicos. Rivalidades legendarias grabadas en acero.
 
 #pagebreak()
@@ -90,7 +90,7 @@ excelencia en acero y movimiento mecánico.
 
 Cada detalle refleja esa búsqueda: cronógrafo automático, 
 caja bi-componente, cristal de zafiro. Los colores especiales 
-—Rosso Italia y Azul/Amarillo Nano— homenajean las rivalidades
+—Rosso Italia y Bleu de France— homenajean las rivalidades
 legendarias de la F1. Un reloj que celebra la velocidad y 
 respeta su legado.
 
@@ -136,7 +136,7 @@ detenida y el segundero a las
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
 La trasera atornillada alberga una ventana de cristal de 
-zafiro que permite contemplar la rueda de balancín del 
+zafiro que permite contemplar el volante del 
 movimiento Peacock SL4617 en su danza continua.
 ]))
 

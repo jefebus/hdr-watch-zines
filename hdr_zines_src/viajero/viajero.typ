@@ -30,7 +30,7 @@
 *ESPECIFICACIONES TÉCNICAS*
 - Caja de acero 316L acabado pulido
 - Diámetro: 41mm, espesor: 12,3mm
-- Lug to lug: 48mm, anchura asas: 22mm
+- Lug to lug: 48mm, anchura asas: 20mm
 - Corona grabada de 8mm de diámetro
 - Cristal zafiro domed con AR interno
 - Bisel zafiro funcional ciudades
@@ -52,11 +52,11 @@ espíritu explorador del español
 por su propia geografía.
 
 El bisel de zafiro presenta 
-destinos españoles en español: 
-Barcelona, Madrid, Bilbao, 
-Sevilla, Valencia, Santiago, 
-Zaragoza, Palma, Granada, 
-Toledo, Córdoba, Salamanca.
+destinos del mundo escritos en 
+español, exóticos e inusuales: 
+de Azores a Madrid, ciudades 
+que no suelen aparecer en un 
+bisel worldtimer.
 
 Un homenaje a los viajes en 
 Renault 4 TL por las carreteras 
@@ -119,16 +119,15 @@ orienta al viajero en su camino.
 
 Bisel de cristal de zafiro 
 perfectamente funcional con 
-destinos españoles grabados 
-en español. Un lujo poco común 
+los husos horarios del mundo 
+rotulados en español. Un lujo poco común 
 que eleva el empaque del reloj.
 
 Cada ciudad representa una 
 aventura, un destino, una 
-historia por descubrir. Desde 
-la costa mediterránea hasta los 
-Picos de Europa. Del Camino de 
-Santiago a las dehesas extremeñas.
+historia por descubrir. Un 
+viaje alrededor del mundo sin 
+salir de la muñeca.
 
 Viajar por España: un destino 
 exótico para el español. Los 
@@ -155,8 +154,8 @@ inferior para poner a cero
 *Ajustes:* Corona en primer 
 punto: ajustar hora. 
 
-*Mantenimiento:* Resistente 50m. 
-No sumergir. Revisión cada 4-5 
+*Mantenimiento:* Resistente 100m. 
+Pulsadores siempre fuera del agua. Revisión cada 4-5 
 años. Guardar en lugar seco. La 
 correa de piel requiere cuidado 
 especial.
