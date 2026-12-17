@@ -153,7 +153,8 @@ múltiples zonas horarias.
 
 Corona de tres posiciones:
 - Posición 0: Corona roscada
-- Posición 1: Ajuste de fecha
+- Posición 1: aguja GMT (sentido
+  horario) y fecha (antihorario)
 - Posición 2: Ajuste de hora
 
 La manecilla GMT da una vuelta
