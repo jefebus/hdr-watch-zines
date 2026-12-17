@@ -32,12 +32,8 @@
 *Caja:* Acero inoxidable 
 arenada, molde propio Astar
 
-*Diámetro:* 40 mm (sin corona)
-43 mm (con corona)
-
-*Largo:* 49,8 mm
-
-*Grosor:* 14,4 mm
+*Medidas:* 40 mm (43 con corona);
+largo 49,8 mm; grosor 14,4 mm
 
 *Cristal:* Zafiro con triple 
 antireflejo interior
@@ -45,7 +41,7 @@ antireflejo interior
 *Bisel:* Cerámico
 
 *Movimiento:* Seiko NH34 GMT 
-automático
+automático, fecha a las 3
 
 *Función GMT:* Segundo uso 
 horario independiente
@@ -60,6 +56,7 @@ y lema de la UME
 *Correa:* NATO 20mm
 
 *Luminiscencia:* Superluminova
+BGW9, también en la aguja GMT
 
 #pagebreak()
 
@@ -171,13 +168,15 @@ en posición normal.
 
 *Ajuste de hora local:*
 Desenroscar la corona, tirar 
-a segunda posición y ajustar 
+a segunda posición (el
+segundero se detiene) y ajustar
 la hora. Volver a enroscar.
 
-*Ajuste de GMT:*
-Primera posición de corona 
-permite ajustar la aguja GMT 
-independientemente.
+*Ajuste de GMT y fecha:*
+Corona en primera posición:
+en sentido horario mueve la
+aguja GMT; en sentido
+antihorario, la fecha.
 
 *Mantenimiento:*
 Limpiar con paño húmedo. 

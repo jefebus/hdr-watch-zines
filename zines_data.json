@@ -2003,7 +2003,8 @@
     "lift_angle": 53,
     "lift_angle_notes": "Confirmado por doble fuente — misma familia NH3x.",
     "complications": [
-      "gmt"
+      "gmt",
+      "date"
     ],
     "sourceFolder": "hdr_zines_src/ume_2",
     "pdfFolder": "HdR zines/RSWC UME Tipo 2",
