@@ -42,8 +42,9 @@
 - Full Super Luminova Swiss azul
 - Bisel interno bidireccional (corona 9h)
 - Impermeabilidad: 100 metros (10 bar)
-- Corona a las 9 roscada
-- Correa de nylon azul con hebilla de titanio
+- Coronas roscadas: 9h bisel, 3h agujas
+- Sin aguja segundera
+- Correa militar de tela hecha para el proyecto
 - Módulo digital SKMEI 2049
 - Módulo analógico Miyota 2035
 - Baterías: CR2025 + SR626SW
@@ -69,16 +70,13 @@ incluso bajo fuerzas G extremas de hasta 9G en la cabina del Typhoon.
 
 *VALIDACIÓN EN VUELO REAL*
 
-Antes de la producción en serie, el Ala 14 del Ejército del Aire y del Espacio (base de Albacete) realizó extensas pruebas en vuelo real con el Eurofighter Typhoon a bordo.
+Antes de la producción en serie, los dos samples se entregaron en mano en la Base Aérea de Albacete (Los Llanos) el 31 de octubre de 2025.
 
-Los pilotos sometieron el reloj a:
-- Maniobras de 9G de aceleración centrífuga
-- Cambios bruscos de presión de cabina
-- Temperaturas extremas (de +40°C a -50°C)
-- Vibración constante de motores EJ200
-- Radiación solar intensa a 11.000 metros
+El 4 de noviembre de 2025 los pilotos del Ala 14 los llevaron en vuelos de exhibición con el Eurofighter Typhoon, a todo lo que da el avión (+9G / -3G). Al día siguiente el Typhoon azul volvió a volar en varias salidas.
 
-Resultados: Aprobado con Excelencia
+Resultado: test superado sin ninguna incidencia.
+
+La trasera de serie lleva grabada la fecha de la prueba de vuelo con el Ala 14.
 
 #pagebreak()
 
@@ -144,7 +142,7 @@ CARACTERÍSTICAS
 #v(-0.5em)
 
 El Miyota 2035 es un movimiento de precisión de cuarzo:
-- Calibre rotor de máxima confiabilidad
+- Estándar de la industria en fiabilidad
 - Duración de batería: 24-36 meses, pila SR626SW / 377
 - Frecuencia: 32.768 Hz
 - Precisión: ±20 segundos/mes
@@ -159,7 +157,7 @@ AJUSTE DE HORA
 MANTENIMIENTO
 #v(-0.5em)
 
-- No requiere servicio especial durante 2-3 de uso normal
+- No requiere servicio especial durante 2-3 años de uso normal
 - No abra la tapa trasera innecesariamente (sella el reloj)
 
 #pagebreak()
@@ -167,7 +165,7 @@ MANTENIMIENTO
 #image("typhoon_back.jpeg", width: 100%, height: 50%, fit: "cover")
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-Trasera protegida por zafiro
+Trasera roscada protegida por zafiro
 
 Escarapelas del Consorcio Eurofighter:
 
