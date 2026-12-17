@@ -34,10 +34,11 @@
 ///////////////////////////////////////////////////////////////////////////////
 *ESPECIFICACIONES TÉCNICAS*
 
-- Caja: acero 316L, 43,8 mm
-- Lug to lug: 48 mm
+- Caja: acero 316L, 41 mm
+  (43,45 mm con corona)
+- Lug to lug: 48,5 mm
 - Grosor: 11,8 mm
-- Ancho brazalete: 22/20 mm
+- Ancho brazalete: 20/18 mm
 - Corona roscada RSWC, 6 mm
 - Bisel: acero o PVD según versión
 - Inserto cerámico negro, BGW9
