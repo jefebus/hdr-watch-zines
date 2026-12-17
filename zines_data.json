@@ -2668,8 +2668,8 @@
     "price": 172,
     "case_diameter": 42,
     "case_height": 12.0,
-    "strap_width": null,
-    "movement_type": "manual",
+    "strap_width": 20,
+    "movement_type": "automatic",
     "movement_id": "2415",
     "lift_angle": 42,
     "lift_angle_notes": "Confirmado — 17jewels.info; la entrada Vostok 2409/2415 documenta 42° para ambos calibres.",
@@ -2680,12 +2680,12 @@
     "lane_id": "otros",
     "has_zine": true,
     "project_status": "delivered",
-    "water_resist": 200,
+    "water_resist": 20,
     "models": [
       ""
     ],
     "units": [
-      50
+      75
     ]
   }
 ]
