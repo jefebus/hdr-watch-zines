@@ -54,8 +54,8 @@ La tapa trasera con cristal permite admirar el movimiento Sellita SW-200.
 
 *LA ESFERA*
 
-La esfera del Caballero presenta un delicado acabado plateado con 
-textura rayos de sol que captura la luz de manera singular.
+La esfera del Caballero presenta un delicado acabado plateado o dorado
+con textura rayos de sol que captura la luz de manera singular.
 
 Las agujas dauphine pulidas se deslizan elegantemente sobre los índices 
 aplicados, también pulidos y ligeramente curvados, creando una lectura 
