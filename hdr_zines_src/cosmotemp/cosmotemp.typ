@@ -32,28 +32,27 @@
 
 - Caja de acero 316L grado suizo
 - Cristal de zafiro con AR interno
-- Tapa trasera roscada grabada
+- Trasera grabada con 4 tornillos
 - Impermeabilidad: 5 ATM (50 metros)
-- Correa de acero sólido con ajuste rápido
-- Módulo digital SKMEI 2198
-- Funciones digitales completas:
+- Brazalete macizo con cierre tipo Citizen
+- Ana-digi SKMEI 2198 + recambio
+- Funciones:
   - Hora, minutos, segundos (12/24H)
-  - Calendario completo (año/mes/semana/día)
+  - Calendario completo
   - *Termómetro: -10°C a +50°C*
   - *Cronógrafo a 1/1000 segundo*
-  - Dual time (segunda zona horaria)
+  - Dual time (2.ª zona)
   - Alarma y señal horaria
   - Temporizador cuenta regresiva
-  - Retroiluminación LCD
-  - Indicador batería baja
+  - Luz LCD e indicador de batería
 
 #pagebreak()
 
-*PRIMER DIGITAL RSWC*
+*LOS PRIMEROS DIGITALES RSWC*
 
-El Cosmotemp marca un hito 
-histórico: el primer reloj 
-completamente digital de RSWC.
+Con el World Timer, el Cosmotemp
+abre la línea Super Stellar:
+los primeros RSWC con pantalla.
 
 Nacido en el foro Hablemos de 
 Relojes, heredero directo de 
@@ -65,10 +64,10 @@ coleccionistas G-Shock.
 Este proyecto representa el 
 regreso a las raíces: celebrar 
 los relojes japoneses que nos 
-enamoraron. Un tributo a los 
-Casio digitales clásicos, pero 
-con materiales premium que 
-ningún Casio tuvo jamás.
+enamoraron. Un tributo al 
+Citizen Ana-Digi-Temp, con 
+esfera rediseñada y zafiro 
+que el original nunca tuvo.
 
 #pagebreak()
 
@@ -83,7 +82,7 @@ futuro en tu muñeca.
 El Cosmotemp recupera esa magia 
 con función termómetro (-10°C a 
 +50°C) y cronógrafo de precisión 
-milimétrica (1/1000 segundo).
+a la milésima de segundo.
 
 Pero lo eleva: cristal de zafiro 
 irrayable, acero grado suizo, 
@@ -175,7 +174,7 @@ RETROILUMINACIÓN
 BATERÍA
 #v(-0.5em)
 
-- CR2016 o CR2025
+- CR2016
 - Vida: 1-2 años
 
 #pagebreak()
@@ -185,7 +184,7 @@ BATERÍA
 })
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-La tapa trasera roscada de acero presenta grabado cósmico inspirado 
+La tapa trasera atornillada de acero presenta grabado cósmico inspirado 
 en los viajes espaciales y la exploración científica. Un tributo a 
 la era donde los digitales representaban el futuro tecnológico.
 ]))
