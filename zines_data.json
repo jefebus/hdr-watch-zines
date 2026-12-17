@@ -1141,9 +1141,11 @@
     "project_status": "delivered",
     "water_resist": 100,
     "models": [
+      "Piloto Checo",
       "Escuadrón 312"
     ],
     "units": [
+      50,
       50
     ]
   },
