@@ -38,7 +38,7 @@
 - Impermeable: 300 metros.
 - Trasera grabada HdR-RSWF.
 - Corona firmada.
-- Correa de goma. Ancho: 20mm.
+- Correa de goma (brazalete opcional, 7 €). Ancho: 20mm.
 #pagebreak()
 
 *EL CASTILLO DE LOS SIETE MARES*
