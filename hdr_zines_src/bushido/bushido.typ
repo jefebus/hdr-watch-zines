@@ -80,8 +80,9 @@ para despejar sospechas.
 
 En invierno de 1703 asaltaron 
 la residencia de Kira. Tras 
-cumplir su misión, los 47 
-practicaron seppuku.
+cumplir su misión, 46 hicieron
+seppuku; el más joven fue
+perdonado por el shōgun.
 
 Su sacrificio restauró el honor 
 del clan Asano, convirtiéndose 
