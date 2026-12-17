@@ -2369,7 +2369,7 @@
     "complications": [
       "chronograph"
     ],
-    "chronograph_layout": "monocompax",
+    "chronograph_layout": "bicompax",
     "sourceFolder": "hdr_zines_src/competidor",
     "pdfFolder": "HdR zines/SyS Competidor",
     "movement_company": "Seagull",
