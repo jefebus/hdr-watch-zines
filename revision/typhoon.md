@@ -26,3 +26,7 @@ Titanio grado 2 con DLC, zafiro plano con AR azul, esfera azul «tono Aerospace�
 
 - **Pila del módulo digital**: el zine dice CR2025, pero submariner escribe CR2016 en #521, antes de la producción. Conviene mirar las instrucciones o el manual de cambio de pilas de @Omega1.
 - **Unidades**: el JSON dice 130. #703 da 247 relojes en total entre Typhoon y Ala 14, más los 35 donados. Con 115 Ala 14 (los packs) salen unos 132 Typhoon. No hay una cifra final exacta en el hilo.
+
+## Versión alemana (`typhoon_de.typ`)
+
+Corregida igual que la española: coronas a las 9 y a las 3, sin segundera, correa militar de tela, prueba de vuelo real con fechas en lugar de la lista inventada, «Industriestandard» en vez de «Rotorkaliber» y fondo atornillado.
