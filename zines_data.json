@@ -262,7 +262,7 @@
     "has_zine": true,
     "lug_to_lug": 44,
     "project_status": "delivered",
-    "water_resist": 100,
+    "water_resist": null,
     "models": [
       "Dial champán",
       "Dial negro"
