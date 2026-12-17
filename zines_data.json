@@ -5,8 +5,8 @@
     "brand": "Agat",
     "model": "194 4C / 195 4C",
     "emoji": "⌚",
-    "year": 2013,
-    "month": 3,
+    "year": 2014,
+    "month": 11,
     "description_es": "Proyecto Agat / HdR con Zlatoust. Edición limitada a 25 unidades de relojes rusos clásicos de buceo (194 4C manual y 195 4C automático).",
     "description_de": "Agat / HdR Projekt mit Zlatoust. Limitierte Auflage von 25 Einheiten klassischer russischer Taucheruhren (194 4C manuell und 195 4C automatisch).",
     "description_en": "Agat / HdR project with Zlatoust. Limited edition of 25 units of classic Russian diver watches (194 4C manual and 195 4C automatic).",
@@ -30,7 +30,7 @@
     "has_zine": true,
     "_comment_project_status": "Valores válidos de project_status: active, payment, prototyping, production, in_delivery y delivered.",
     "project_status": "delivered",
-    "water_resist": 200,
+    "water_resist": 100,
     "models": [
       "Manual",
       "Automático"
