@@ -32,11 +32,11 @@
 
 - Gehäuse aus Swiss-Grade 316L-Stahl
 - Saphirglas mit AR-Beschichtung innen
-- Verschraubter gravierter Gehäuseboden
+- Gravierter Boden mit 4 Schrauben
 - Wasserdichtigkeit: 5 ATM (50 Meter)
-- Edelstahlarmband mit Schnellwechsel
-- Digitalmodul SKMEI 2198
-- Digitale Vollausstattung:
+- Massives Band, Citizen-Faltschließe
+- Ana-Digi SKMEI 2198 + Ersatzmodul
+- Funktionen:
   - Zeit, Minuten, Sekunden
   - Vollkalender 
   - *Thermometer: -10°C +50°C*
@@ -44,17 +44,16 @@
   - Dual Time (zweite Zeitzone)
   - Alarm und Stundensignal
   - Countdown-Timer
-  - LCD-Beleuchtung
-  - Niedrigbatteriestandsanzeige
+  - LCD-Licht und Batterieanzeige
 
 #pagebreak()
 
-*ERSTER RSWC-DIGITAL*
+*DIE ERSTEN RSWC-DIGITALUHREN*
 
-Der Cosmotemp markiert einen
-historischen Meilenstein: die
-erste vollständig digitale
-Uhr von RSWC.
+Zusammen mit dem World Timer
+eröffnet der Cosmotemp die
+Super-Stellar-Linie: die ersten
+RSWC mit Display.
 
 Im Forum Hablemos de Relojes
 geboren, Nachfolger von
@@ -65,9 +64,9 @@ G-Shock-Sammlergemeinschaft.
 Dieses Projekt feiert die
 japanischen Uhren, die uns
 begeisterten. Ein Tribut an
-klassische Casio-Digitals mit
-Premiumqualität, die kein
-Casio je hatte.
+die Citizen Ana-Digi-Temp, mit
+neuem Zifferblatt und Saphir,
+den das Original nie hatte.
 
 #pagebreak()
 
@@ -82,8 +81,8 @@ technologie am Handgelenk.
 Der Cosmotemp erweckt diese 
 Magie neu: Thermometer 
 (-10°C bis +50°C) und 
-Millimeterpräzisions-
-Chronograph (1/1000 Sek.).
+Chronograph auf die
+Tausendstelsekunde.
 
 Aber er hebt es an: unzerkratz-
 bares Saphirglas, Swiss-Grade-
@@ -176,7 +175,7 @@ HINTERGRUNDBELEUCHTUNG
 BATTERIE
 #v(-0.5em)
 
-- CR2016 oder CR2025
+- CR2016
 - Lebensdauer: 1–2 Jahre
 
 #pagebreak()
@@ -186,7 +185,7 @@ BATTERIE
 })
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-Der gravierte verschraubte Gehäuseboden zeigt kosmische Motive, 
+Der gravierte, mit Schrauben befestigte Gehäuseboden zeigt kosmische Motive, 
 inspiriert von Raumfahrt und wissenschaftlicher Erkundung. Ein 
 Tribut an die Ära, als Digitaluhren die technologische Zukunft 
 verkörperten.

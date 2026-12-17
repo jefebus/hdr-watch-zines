@@ -31,3 +31,7 @@ También he compactado algunas líneas de especificaciones (calendario, dual tim
 
 - **Rango del termómetro** (-10 a +50 °C), **cuenta atrás**, «automático hasta 2099» y **duración de la pila**: no aparecen en el hilo. La lista de funciones de #1 no incluye cuenta atrás, pero el JSON y el zine sí. Habría que comprobarlo con el manual del 2198.
 - **Mes**: el JSON dice septiembre de 2024 (la presentación). Las entregas fueron en mayo de 2025.
+
+## Versión alemana (`cosmotemp_de.typ`)
+
+Corregida igual que la española: fondo con 4 tornillos, brazalete con cierre tipo Citizen, ana-digi con módulo de recambio, homenaje al Citizen Ana-Digi-Temp en lugar de a Casio, «Tausendstelsekunde» en lugar de «Millimeterpräzision» y CR2016.
