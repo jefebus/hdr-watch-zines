@@ -166,8 +166,8 @@ Dunkelheit vermeiden.
 startet/stoppt. Untere Taste
 setzt auf null zurück. Orangefar-
 bener Schlepper misst Sekunden.
-Subzifferblätter: Minuten (9h)
-und Stunden (3h).
+Subzifferblätter: Stoppminuten
+(6h), 24 h (3h), Sekunden (9h).
 
 *Wartung*: Dichtheit alle 2 Jahre
 prüfen. Mit weichem Tuch reinigen.
