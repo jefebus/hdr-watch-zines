@@ -50,7 +50,7 @@
 - Corona: roscada
 - Hermeticidad: 100 m
 - Correa: piel marrón 23 mm
-- Hebilla: firmada
+- Hebilla de acero · fondo roscado
 - Peso: 125 g
 - Edición limitada: 50 unidades
 
@@ -120,7 +120,7 @@ Operación Blitz: 40.000 civiles muertos, pero la RAF se recupera.
 ///////////////////////////////////////////////////////////////////////////////
 *"NUNCA TANTOS DEBIERON TANTO A TAN POCOS"*
 
-La Luftwaffe pierde 2.265 aviones. La RAF, aunque en inferioridad, 
+Hasta mayo de 1941 la Luftwaffe pierde 2.265 aviones. La RAF 
 reconstruye sus bases. Las fábricas británicas producen más Spitfires.
 
 Hitler ve truncado su plan de invasión. Decide mirar hacia el este: 
