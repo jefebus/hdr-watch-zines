@@ -1965,7 +1965,9 @@
     "movement_id": "YN55A",
     "lift_angle": 52,
     "lift_angle_notes": "Hipótesis — Caliber Corner lo marca explícitamente «needs confirmed»; valor de consenso comunitario, no ficha oficial de Orient.",
-    "complications": [],
+    "complications": [
+      "date"
+    ],
     "sourceFolder": "hdr_zines_src/ume_1",
     "pdfFolder": "HdR zines/RSWC UME Tipo 1",
     "movement_company": "Seiko Epson",
