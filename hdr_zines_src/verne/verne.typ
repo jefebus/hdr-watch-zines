@@ -29,7 +29,7 @@
 
 *ESPECIFICACIONES TÉCNICAS*
 - Caja en acero quirúrgico 316L
-- Diámetro: 42mm, lug to lug: 44mm, espesor: 10,8mm
+- Diámetro: 42mm, lug to lug: 44mm, espesor: 11mm
 - Corona y tapa roscadas
 - Resistencia: 200 metros
 - Movimiento automático PT5000 con calendario
@@ -39,7 +39,7 @@
 - Agujas tridimensionales
 - Superluminova BGW-9 azul
 - Brazalete integrado
-- Ancho de asas: 20mm
+- Paso interno del brazalete: 13mm
 
 Disponible en Classic Nautilus Blue (azul) y Final Edition 
 Green (verde).
@@ -70,34 +70,29 @@ longitudinales que evocan las líneas del casco del Nautilus.
 
 El brazalete integrado se funde perfectamente con la caja, 
 combinando acabados pulidos en los centros y satinados en 
-laterales. El cierre desplegable incluye ajuste de seguridad 
-y micro-ajuste.
+laterales. El cierre es de doble mariposa.
 
 Las agujas tridimensionales y los índices aplicados con 
-Superluminova BGW-9 garantizan perfecta legibilidad. La caja 
-permite usar correas estándar de 20mm para versatilidad.
+Superluminova BGW-9 garantizan perfecta legibilidad.
 #pagebreak()
 
 *MOVIMIENTO PT5000*
 
 El calibre PT5000 es un movimiento automático de alta calidad 
 basado en el legendario ETA 2824-2. Con 28.800 alternaciones 
-por hora y 26 rubíes, ofrece precisión y fiabilidad probadas.
+por hora y 25 rubíes, ofrece precisión y fiabilidad probadas.
 
 Características:
 - Cuerda automática bidireccional
-- Calendario instantáneo a medianoche
+- Parada de segundero y ajuste rápido de fecha
 - Reserva de marcha: 38 horas
-- Regulado en 5 posiciones
-- Sistema anti-choque KIF
-- Espiral Nivarox
 
 Robusto, preciso y fácilmente revisable por cualquier relojero, 
 asegurando la longevidad del reloj.
 
 #pagebreak()
 
-*LA TRASERA Y EL PULPO GIGANTE*
+*LA TRASERA Y EL CALAMAR GIGANTE*
 
 La trasera del Verne presenta un grabado espectacular del ataque 
 del calamar gigante al Nautilus, una de las escenas más icónicas 
