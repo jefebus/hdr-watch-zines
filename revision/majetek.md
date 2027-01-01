@@ -4,10 +4,7 @@ Fuente: hilo HdR t/233295 (abierto el 29-6-2023), posts #1, #26, #495 y #526. Lo
 
 ## Errores corregidos en el zine
 
-| Dónde | Antes | Ahora | Motivo |
-|---|---|---|---|
-| Batalla de Inglaterra | El Escuadrón 312 se formó el 29 de junio de 1941 en Duxford. | …el 29 de agosto de 1940 en Duxford. | El error viene del post #1. El 312 se formó en Duxford el 29-8-1940, en plena Batalla de Inglaterra. Con «1941» el párrafo se contradecía. |
-| Batalla de Inglaterra | Josef František logró más de 17 derribos. Kuttelwascher: 18 victorias nocturnas con el Mosquito. | František, con el escuadrón polaco 303, logró 17 derribos. Kuttelwascher: 18 victorias en misiones nocturnas de intrusión con el Hurricane. | František era checo pero voló en el 303 polaco, no en un escuadrón checoslovaco. Kuttelwascher logró sus 18 victorias con el Hurricane IIc del No. 1 Squadron; con el Mosquito no derribó ninguno. El post #1 lo atribuía al Mosquito. |
+Sin cambios en el texto: Jefebus decidió mantener lo que dice el hilo (post #1) aunque no coincida con otras fuentes históricas (fecha de formación del 312, escuadrón de František, avión de Kuttelwascher).
 
 ## Cambios en `zines_data.json`
 
