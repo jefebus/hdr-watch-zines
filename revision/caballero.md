@@ -4,6 +4,7 @@ Hilo: https://www.hablemosderelojes.com/t/254083 (post #1).
 
 | Dónde | Antes | Ahora | Motivo |
 |---|---|---|---|
+| Descripción | «diseño minimalista de dos tonos que juega con la dualidad Sol y Sombra» | «La esfera nacarada tiene un diseño sobrio y minimalista.» | No hay dos tonos; cambio pedido por Jefebus. |
 | La esfera | acabado plateado con textura rayos de sol; «los tres acabados se reflejan en la esfera» | acabado nacarado; los tres acabados comparten esfera y se distinguen por la combinación de caja, agujas e índices | Indicado por Jefebus en la revisión: la esfera es nacarada y común a las tres versiones (Clásico todo dorado, Deportivo acero con índices dorados, Moderno todo plata). |
 
 ## Cambios en zines_data.json
