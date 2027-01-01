@@ -16,8 +16,8 @@
 ///////////////////////////////////////////////////////////////////////////////
 // 1) PORTADA
 ///////////////////////////////////////////////////////////////////////////////
-#block(width: 100%, height: 100%, fill: black, {
-  place(bottom, image("takamori_front.jpeg", width: 100%))
+#block({
+  image("takamori_front.jpeg", width: 100%, height: 100%, fit: "cover")
   place(top + center, dy: 3mm, box(
     fill: rgb(0, 0, 0, 150),
     inset: 8pt,
