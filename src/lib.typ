@@ -293,10 +293,11 @@
 
 
 
-    // Place a small image in the bottom-right margin inside the A4 page
-    // kept within page bounds and not overlapping the frames
-    place(bottom + right, dx: -10mm, dy: -10mm)[
-      #image("folding_schema.jpeg", width: 50mm, fit: "contain")
+    // Folding instructions, in the strip that is trimmed off to the right of
+    // the frames. The drawing is 62x70mm and sits between the horizontal cut
+    // lines at the middle and the bottom of the grid, without covering them.
+    place(bottom + right, dx: 8mm, dy: -15mm)[
+      #image("folding_schema.svg", width: 62mm)
     ]    
   }
 }

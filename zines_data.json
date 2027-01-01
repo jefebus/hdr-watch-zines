@@ -2567,6 +2567,48 @@
     ]
   },
   {
+    "id": "roquina_skindiver",
+    "title": "Roquina Skindiver",
+    "brand": "Roquina",
+    "model": "Skindiver",
+    "emoji": "🥊",
+    "year": 2027,
+    "month": 1,
+    "category": "diver",
+    "description_es": "Skindiver de estética setentera inspirado en los Mortima: 39 mm, plexiglás con lupa interior y bisel de aluminio sin clics. Versiones Worldtimer, con bisel de ciudades, y Black",
+    "description_de": "Skindiver im Stil der 70er, inspiriert von Mortima: 39 mm, Plexiglas mit innenliegender Lupe und Aluminiumlünette ohne Rastung. Versionen Worldtimer, mit Städtelünette, und Black",
+    "description_en": "Seventies-style skindiver inspired by Mortima: 39 mm, plexiglass with internal magnifier and click-free aluminium bezel. Worldtimer version, with city bezel, and Black version",
+    "hdr_link": "https://www.hablemosderelojes.com/t/284017",
+    "price": 165,
+    "case_diameter": 39,
+    "case_height": 14,
+    "strap_width": null,
+    "movement_type": "automatic",
+    "movement_id": "8215",
+    "lift_angle": 49,
+    "lift_angle_notes": "Confirmado — Caliber Corner, ficha del Miyota 8215.",
+    "complications": [
+      "date",
+      "world_time"
+    ],
+    "sourceFolder": "hdr_zines_src/roquina_skindiver",
+    "pdfFolder": "HdR zines/Roquina Skindiver",
+    "movement_company": "Miyota",
+    "lane_id": "roquina",
+    "has_zine": true,
+    "lug_to_lug": 49.5,
+    "project_status": "active",
+    "water_resist": 70,
+    "models": [
+      "Worldtimer",
+      "Black"
+    ],
+    "units": [
+      75,
+      75
+    ]
+  },
+  {
     "id": "viajero",
     "title": "Sol y Sombra Viajero",
     "brand": "Sol y Sombra",
