@@ -1852,7 +1852,7 @@
     "lane_id": "rswc",
     "has_zine": true,
     "lug_to_lug": 48.5,
-    "project_status": "prototyping",
+    "project_status": "production",
     "water_resist": 200,
     "models": [
       "Murasaki",
@@ -1903,7 +1903,7 @@
     "lane_id": "rswc",
     "has_zine": true,
     "lug_to_lug": 48.5,
-    "project_status": "active",
+    "project_status": "prototyping",
     "water_resist": 200,
     "models": [
       "Original",
