@@ -1,4 +1,12 @@
-﻿## 🆕 Últimas actualizaciones (Noviembre 2026)
+﻿## 🆕 Últimas actualizaciones (Enero 2027)
+
+### 📖 Nuevo zine
+- **Roquina Skindiver** — nuevo folleto para las versiones *Worldtimer* y *Black*: origen del nombre, relojería popular de los 70, plexiglás y bisel sin clics, uso del bisel de ciudades, textos de la esfera y trasera del buzo
+
+### 🔄 Datos
+- Nueva colección **Roquina** en el índice, la cronología y las fichas. En las estadísticas cuenta dentro de Otros
+
+## 🆕 Últimas actualizaciones (Noviembre 2026)
 
 ### 📖 Nuevo zine
 - **RSWC The Legacy** — nuevo folleto (*Original* y *Bleu Marine Nationale*), diver inspirado en los galeones del Siglo de Oro. Historia, construcción (corona a las 6, AFTERGLOW, Flexo-Matic, zafiro super-domed), variantes, calibres SW200/PT5000 y trasera barroca
