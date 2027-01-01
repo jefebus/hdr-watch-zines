@@ -88,7 +88,7 @@
 
         .timeline-headers {
             display: grid;
-            grid-template-columns: 65px 1fr 1fr 1fr;
+            grid-template-columns: 65px 1fr 1fr 1fr 1fr;
             gap: 6px;
             position: sticky;
             top: 0;
@@ -118,6 +118,11 @@
             border-color: #e2a44a;
         }
 
+        .swimlane-header.roquina {
+            color: #e0603a;
+            border-color: #e0603a;
+        }
+
         .swimlane-header.otros {
             color: #6c757d;
             border-color: #6c757d;
@@ -125,7 +130,7 @@
 
         .timeline-row {
             display: grid;
-            grid-template-columns: 65px 1fr 1fr 1fr;
+            grid-template-columns: 65px 1fr 1fr 1fr 1fr;
             gap: 6px;
             align-items: start;
             margin-bottom: 3px;
@@ -338,7 +343,7 @@
 
             .timeline-headers,
             .timeline-row {
-                grid-template-columns: 50px 1fr 1fr 1fr;
+                grid-template-columns: 50px 1fr 1fr 1fr 1fr;
                 gap: 4px;
                 font-size: 0.85em;
             }
@@ -458,7 +463,7 @@
                 <button class="lang-btn" onclick="setLanguage('en')">EN</button>
             </div>
             <h1>📚 HdR Watch Projects Timeline ⌚</h1>
-            <p class="subtitle">Hablemos de Relojes - 2026 to 2017</p>
+            <p class="subtitle">Hablemos de Relojes - 2027 to 2017</p>
             <div style="margin-top: 8px; font-size: 0.75em; opacity: 0.8;">
                 📚 Fuentes: 
                 <a href="https://www.hablemosderelojes.com/t//268418" target="_blank" style="color: #0F82AF; text-decoration: none; margin: 0 6px;">Índice alfabético (@JOSERRA100)</a> · 
@@ -474,6 +479,7 @@
                 <div></div>
                 <div class="swimlane-header rswc">RSWC Collection</div>
                 <div class="swimlane-header sys">Sol y Sombra</div>
+                <div class="swimlane-header roquina">Roquina</div>
                 <div class="swimlane-header otros">Other Projects</div>
             </div>
 
@@ -551,6 +557,7 @@
                         month: zine.month,
                         rswc: [],
                         sys: [],
+                        roquina: [],
                         otros: []
                     };
                 }
@@ -589,6 +596,7 @@
                     </div>
                     ${renderProjectCards(data.rswc)}
                     ${renderProjectCards(data.sys)}
+                    ${renderProjectCards(data.roquina)}
                     ${renderProjectCards(data.otros)}
                 </div>
             `;
@@ -736,7 +744,7 @@
             // Update subtitle
             const subtitle = document.querySelector('.subtitle');
             if (isDescending) {
-                subtitle.textContent = 'Hablemos de Relojes - 2026 to 2017';
+                subtitle.textContent = 'Hablemos de Relojes - 2027 to 2017';
             } else {
                 subtitle.textContent = 'Hablemos de Relojes - 2017 to 2026';
             }
