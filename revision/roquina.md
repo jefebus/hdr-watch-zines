@@ -4,12 +4,14 @@ Hilo: https://www.hablemosderelojes.com/t/270403 (post #1, presentado junto al D
 
 | Dónde | Antes | Ahora | Motivo |
 |---|---|---|---|
+| Especificaciones | espesor 15,3 mm (12,6 hasta el bisel) | espesor 15,1 mm | Medido por un forero (#2028: «de 14mm pasó a 15,1mm»); confirmado por Jefebus. |
 | Especificaciones | 5 ATM | 10 ATM | Ficha del #1: «Caja: acero quirúrgico 316L, calidad Swiss Grade. 10 ATM.» |
 
 ## Cambios en zines_data.json
 - `price`: 218 → 215 («Roquina 215 euros». Los 218 € son del Digimático)
 - `strap_width`: 22 → 20 («Ancho de asas 20 mm, cierre de 20 mm». Los 22 mm también son del Digimático; el zine ya decía 20)
 - `water_resist`: 50 → 100 (10 ATM)
+- `case_height`: 15.3 → 15.1 (medida real, confirmada por Jefebus)
 
 ## Verificado y correcto
 - NH36 con día y fecha, 21.600 VPH, 24 rubíes, 41 h; corona roscada de 6 mm con logo; zafiro facetado con AR azulado de tres capas; correa Bund a medida y milanesa; dos tapas roscadas (dibujo bajo zafiro y sello IP oro).
