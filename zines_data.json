@@ -2593,11 +2593,15 @@
     "lane_id": "roquina",
     "has_zine": true,
     "lug_to_lug": 49.5,
-    "project_status": "payment",
+    "project_status": "active",
     "water_resist": 70,
     "models": [
       "Worldtimer",
       "Black"
+    ],
+    "units": [
+      75,
+      75
     ]
   },
   {

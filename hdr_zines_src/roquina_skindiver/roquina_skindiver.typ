@@ -77,7 +77,7 @@
 - Trasera roscada lobulada
 - Correa de caucho FKM
 - Versiones: Worldtimer y Black
-- Edición limitada: 150 unidades entre ambas versiones
+- Edición limitada: 75 unidades de cada versión
 ]
 #pagebreak()
 
@@ -125,7 +125,7 @@ Este no imita un reloj viejo. Es el que podrías haber estrenado entonces: la p�
 // 6) DOS VERSIONES
 ///////////////////////////////////////////////////////////////////////////////
 #pagina([*Dos versiones*], img: "roquina_skindiver_bezel.jpeg", alto: 20mm)[
-*Black.* Esfera negra y bisel de 60 minutos. Lleva el triángulo al minutero y lee el tiempo transcurrido.
+*Black.* Esfera negra. Lleva el triángulo del bisel al minutero y lee el tiempo transcurrido.
 
 *Worldtimer.* Esfera azul y bisel de ciudades:
 
@@ -133,7 +133,7 @@ Este no imita un reloj viejo. Es el que podrías haber estrenado entonces: la p�
 - Lee en la esfera la hora que señala cada ciudad.
 - Cada pareja comparte cifra, con doce horas de diferencia.
 
-El bisel no tiene en cuenta el horario de verano.
+SKAGWAI o TOKIO se escriben como en los biseles de época. No se cuenta el horario de verano.
 ]
 #pagebreak()
 
