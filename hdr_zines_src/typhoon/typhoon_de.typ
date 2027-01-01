@@ -39,9 +39,9 @@
 - Rückglas: Saphir
 - Zifferblatt: blau (Aerospace-Ton)
 - Vollständige blaue Swiss SLN
-- Innerer Zweiweglinnet (Krone 9h)
+- Innere Zweiweg-Lünette (Krone 9h)
 - Wasserdichtigkeit: 100 m (10 bar)
-- Verschraubte Kronen: 9h Lünette, 3h Zeiger
+- Krone 9h verschraubt (Lünette), 3h Drückkrone (Zeiger)
 - Ohne Sekundenzeiger
 - Militär-Textilband, eigens gefertigt
 - Digitalmodul SKMEI 2049

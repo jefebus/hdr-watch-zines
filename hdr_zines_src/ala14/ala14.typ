@@ -42,7 +42,7 @@
 - Full Super Luminova Swiss azul
 - Bisel interno bidireccional (corona 9h)
 - Impermeabilidad: 100 metros (10 bar)
-- Coronas roscadas: 9h bisel, 3h agujas
+- Corona 9h roscada (bisel), 3h a presión (agujas)
 - Sin aguja segundera
 - Correa militar de tela verde hecha para el proyecto
 - Módulo digital SKMEI 2049

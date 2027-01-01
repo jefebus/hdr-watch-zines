@@ -6,7 +6,7 @@ Fuente: hilo HdR t/261117 (abierto el 9-6-2025), posts #1, #393, #521, #703, #12
 
 | Dónde | Antes | Ahora | Motivo |
 |---|---|---|---|
-| Especificaciones | Corona a las 9 roscada | Coronas roscadas: a las 9 el bisel, a las 3 las agujas | #1: «Coronas roscadas», con el bisel interno movido por la corona de las 9. La corona de las 3 mueve el Miyota (#1715, #2016). Las instrucciones del propio zine ya decían «tira de la corona a las 3». |
+| Especificaciones | Corona a las 9 roscada | Corona 9h roscada (bisel), 3h a presión (agujas) | Solo la del bisel es roscada; la de las 3 va a presión (#1741: «La corona del ajuste de hora no va roscada porque no es necesario»; #2020). Corregido tras la revisión con Jefebus: en la primera versión puse las dos roscadas por error. |
 | Especificaciones | (no aparece) | Sin aguja segundera | #1: «hemos querido prescindir de la aguja segundera». |
 | Especificaciones | Correa de nylon azul con hebilla de titanio | Correa militar de tela hecha para el proyecto | Se presentó con una NATO gris. Al final se entregó con una correa militar de tela con hebilla, fabricada solo para este proyecto (#1549, #1889). El hilo no confirma que la hebilla sea de titanio (#2108 lo pregunta). |
 | Validación en vuelo | Pruebas a 9G, cambios de presión, de +40 a -50 °C, vibración de los EJ200, radiación a 11.000 m. «Aprobado con Excelencia». | Samples entregados en Los Llanos el 31-10-2025. Volaron el 4-11-2025 en vuelos de exhibición, a +9G/-3G. Al día siguiente el azul volvió a volar. Test superado sin incidencias. La trasera de serie lleva grabada la prueba. | Solo la prueba a 9G tiene fuente (#1245). La presión, las temperaturas, la vibración y la radiación no aparecen en el hilo. Fechas y resultado: #1210, #1245, #1257 y #1325. Texto de la trasera: #1384, #1395 y #1794. |
@@ -30,3 +30,5 @@ Titanio grado 2 con DLC, zafiro plano con AR azul, esfera azul «tono Aerospace�
 ## Versión alemana (`typhoon_de.typ`)
 
 Corregida igual que la española: coronas a las 9 y a las 3, sin segundera, correa militar de tela, prueba de vuelo real con fechas en lugar de la lista inventada, «Industriestandard» en vez de «Rotorkaliber» y fondo atornillado.
+
+- Versión DE: «Verschraubte Kronen» → «Krone 9h verschraubt (Lünette), 3h Drückkrone (Zeiger)» y errata «Zweiweglinnet» → «Zweiweg-Lünette».

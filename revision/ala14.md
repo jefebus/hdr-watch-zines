@@ -8,7 +8,7 @@ Fuente: hilo HdR t/261117, el mismo del Typhoon. Posts #1, #1201, #1210, #1245, 
 |---|---|---|---|
 | Especificaciones | Titanio grado 2 con DLC | Titanio grado 2 con DLC negro | #1: «con tratamiento DLC y acabado negro». |
 | Especificaciones | Esfera azul tono Aerospace | Esfera negra | #1: «Esfera negra». La esfera azul es la del Typhoon, que se había copiado aquí. |
-| Especificaciones | Corona a las 9 roscada | Coronas roscadas: a las 9 el bisel, a las 3 las agujas | Igual que en el Typhoon (#1, #1715). |
+| Especificaciones | Corona a las 9 roscada | Corona 9h roscada (bisel), 3h a presión (agujas) | Solo la del bisel es roscada; la de las 3 va a presión (#1741: «La corona del ajuste de hora no va roscada porque no es necesario»; #2020). Corregido tras la revisión con Jefebus: en la primera versión puse las dos roscadas por error. |
 | Especificaciones | (no aparece) | Sin aguja segundera | #1. |
 | Especificaciones | Correa de nylon verde oliva con hebilla de titanio | Correa militar de tela verde hecha para el proyecto | #1549 y #1889. El hilo no confirma que la hebilla sea de titanio. |
 | Validación en vuelo | Lista de pruebas sin fuente y «Aprobado con Excelencia» | Fechas reales: entregado el 31-10-2025, voló el 4-11-2025 a +9G/-3G y pasó el test sin incidencias. La fecha de la prueba va grabada en la trasera. | #1210, #1245, #1257, #1325 («el negro voló ayer») y #1384. |
