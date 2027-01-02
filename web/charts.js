@@ -1,9 +1,9 @@
-// Gráficas de las propuestas: SVG y HTML a mano, sin bibliotecas.
-// Cuatro formas bastan para todo lo que enseña hoy la página de estadísticas:
+// Las formas de las gráficas: SVG y HTML a mano, sin bibliotecas.
+// Cuatro bastan para todo lo que enseña la web:
 //   columnas apiladas (evolución por años), puntos (correlaciones),
 //   histograma de puntos (un punto por reloj) y barras ordenadas.
 // Los colores vienen de variables CSS (--c-rswc, --c-sys, --c-otros, --c-one),
-// así cada propuesta las viste a su manera.
+// definidas en app.css.
 (function (global) {
   'use strict';
 

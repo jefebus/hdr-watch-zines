@@ -506,5 +506,10 @@ footer p { margin: 0 0 4px; }
   .dw-pages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .stage { padding: 12px; }
 }
+/* Móviles estrechos: la cabecera se queda con el nombre y los idiomas. */
+@media (max-width: 370px) {
+  .brand em { display: none; }
+  #tabs a { padding: 0 6px; font-size: .84rem; }
+}
 @media (pointer: coarse) { .cmp-btn { width: 40px; height: 40px; } .card-body { padding-right: 54px; } .card-pdf, .tbl-pdf { min-height: 36px; padding: 0 10px; } .langs button { min-height: 36px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }

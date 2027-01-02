@@ -1,6 +1,6 @@
 // Lector del texto de los zines a partir de sus fuentes .typ.
-// Es el mismo código que ya usa watch.html en la web publicada, copiado sin cambios
-// para que las propuestas muestren exactamente el mismo texto.
+// Es el mismo lector que ya tenía la ficha de cada reloj, sin cambios, para que
+// el texto que se enseña siga siendo exactamente el del zine.
 (function (global) {
   'use strict';
 

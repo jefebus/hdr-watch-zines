@@ -1,5 +1,9 @@
 // Dónde están los datos y las imágenes: todo sale de los mismos archivos del repositorio
 // (zines_data.json, las fotos de hdr_zines_src y las páginas y PDF de "HdR zines").
+// Es el único archivo que hay que cambiar para servir la web desde otro sitio. Además de lo
+// que sigue, admite: texts (un JSON con los textos de todos los zines, en lugar de leer cada
+// .typ), sprite en lo que devuelve page() (las ocho páginas juntas en una imagen) y
+// external: true en lo que devuelve pdf() (el PDF está en otra web y se abre en vez de bajarse).
 (function (global) {
   'use strict';
   var V = '?v=2';   // mismo sufijo que ya usaban las páginas: obliga a refrescar las imágenes antiguas

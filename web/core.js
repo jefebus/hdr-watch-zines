@@ -293,7 +293,7 @@
     return out;
   };
 
-  // Variantes con nombre y sus unidades (como en watch.html: solo si hay dos o más).
+  // Variantes con nombre y sus unidades (solo si hay dos o más).
   HDR.variants = function (z) {
     var models = z.models || [], units = z.units || [];
     if (models.filter(function (m) { return m && m.trim(); }).length < 2) return [];
@@ -318,8 +318,7 @@
     back: function (z) { return z.hasZine ? A.back(z) : null; },
     cover: function (z) { return z.hasZine ? A.cover(z, HDR.zineLang(z)) : null; },
     // Si el zine no existe en el idioma activo, se ofrece el PDF en español.
-    pdf: function (z) { return z.hasZine ? A.pdf(z, HDR.zineLang(z)) : null; },
-    folding: A.folding
+    pdf: function (z) { return z.hasZine ? A.pdf(z, HDR.zineLang(z)) : null; }
   };
 
   // Enlace al PDF del zine: lo descarga, salvo que la ruta apunte a otro sitio.
@@ -373,7 +372,7 @@
   };
 
   // ---------------------------------------------------------------------------
-  // Texto de los zines (leído de los .typ con el lector de watch.html)
+  // Texto de los zines (leído de los .typ con el lector de typ.js)
   // ---------------------------------------------------------------------------
   var textCache = {};
   var textBundle = null;
@@ -383,7 +382,7 @@
         textBundle = fetch(A.texts).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
       }
       return textBundle.then(function (all) {
-        // El paquete guarda un registro por zine: {id, es, de}.
+        // Si config.js da un solo archivo con todos los textos, trae un registro por zine: {id, es, de}.
         if (Array.isArray(all)) {
           var map = {};
           all.forEach(function (rec) { map[rec.id] = rec; });
