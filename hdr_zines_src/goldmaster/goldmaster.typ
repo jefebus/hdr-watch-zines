@@ -165,9 +165,9 @@ en posición normal.
 
 *Funciones*: Posición 1 (normal)
 para cuerda manual. Posición 2
-(primer click) para cambio rápido
-de fecha. Posición 3 (segundo
-click) para ajuste de hora.
+(primer click): sin función, el
+reloj no tiene fecha. Posición 3
+(segundo click): ajuste de hora.
 
 *Bisel*: Unidireccional. Gira
 solo en sentido antihorario para

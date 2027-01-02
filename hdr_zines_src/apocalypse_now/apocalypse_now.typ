@@ -76,7 +76,7 @@ La caja “tortuga” del 6105 es inconfundible por su cubrecorona: una extensi�
 de la propia caja que abraza la corona a las 4. En este homenaje, esa pieza
 sigue siendo el rasgo más característico del conjunto. 
 
-San Martin ajusta la geometría: estiliza el cierre hacia las garras para que
+Astar, que lo fabrica también para San Martin, estiliza el cierre hacia las garras para que
 se vea menos “cabezón”, y adopta 20 mm entre asas para facilitar el juego de correas.
 
 Resultado: un reloj grande en medidas, pero más amable en muñeca de lo que parece.

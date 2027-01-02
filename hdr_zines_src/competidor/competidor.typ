@@ -127,11 +127,11 @@ con lume tostado. Solo para
 participantes del "Salto de Fe". 
 Una joya exclusiva.
 
-*AquaRally:* Versión acuática con 
-esfera azul vibrante. El espíritu 
-competidor llevado al agua. 
-Funcionalidad deportiva con alma 
-mediterránea.
+*AquaRally:* «Mar de Aragón». 
+Esfera azul sunray y bisel de 
+buceo bidireccional. El agua del 
+Ebro y el secano aragonés: un 
+crono añejo para el agua.
 
 #pagebreak()
 

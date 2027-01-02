@@ -41,7 +41,7 @@
 - Modelo: RSWC Scaphandre I
 - Caja acero 316L
 - Protector corona integrado
-- Diámetro: 56 mm
+- 56 mm con el protector de corona
 - Grosor: 15 mm
 - Paso correa: 22 mm
 - Hermeticidad: 1200m
@@ -51,7 +51,7 @@
 - Seiko NH35 automático
 - Corona roscada + botón bisel
 - Correas Isofrane naranja/negra
-- Edición: 100 unidades
+- Edición: 100 unidades sin numerar
 - Cofre Astar
 
 #pagebreak()

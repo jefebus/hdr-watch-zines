@@ -101,7 +101,7 @@ Proyecto conjunto con Astar. Fabricado en China con control de calidad HdR.
 
 *Posiciones de la corona*
 
-Pos 0: Presionada - Uso normal y cuerda\ 
+Pos 0: Desenroscada - Cuerda\ 
 Pos 1 Medio - Ajuste fecha y GMT\ 
 Pos 2 Extendida - Ajuste hora
 
@@ -109,7 +109,7 @@ Pos 2 Extendida - Ajuste hora
 
 1. Tire corona a posición 2
 2. Gire para ajustar hora y minutos
-3. Presione corona a posición 0
+3. Presione y rosque la corona
 
 *Ajuste de la fecha*
 

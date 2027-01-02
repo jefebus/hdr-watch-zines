@@ -38,7 +38,7 @@
 - Cristal: Mineral
 - Correa: 18 mm
 - Resistencia: 3 ATM
-- Diales: Blanco, negro, gris aged
+- Diales: blanco o negro
 - Agujas: Catedral o tipo pera (pear)
 - Trasera: Grabada con Gagarin
 
@@ -53,11 +53,11 @@ la historia de la humanidad.
 
 Primer hombre en el espacio exterior. Primer ser humano 
 en experimentar ingravidez. Un vuelo arriesgado en 
-una cápsula diminuta con 50% de probabilidad de volver 
-vivo según los propios técnicos soviéticos.
+una cápsula diminuta.
 
-La reentrada fue crítica. La cápsula se estampó contra 
-el suelo. Gagarin se eyectó y aterrizó en paracaídas. 
+La reentrada fue crítica. A unos 7 km de altura, 
+Gagarin se eyectó y aterrizó en paracaídas, separado 
+de la cápsula. 
 Un héroe que abrió la era espacial.
 
 #pagebreak()
@@ -70,9 +70,8 @@ condiciones extremas: vibraciones tremendas del lanzamiento,
 ingravidez total, temperaturas fluctuantes.
 
 La carrera espacial entre URSS y USA alcanzaba su 
-punto crítico. Cada segundo cronometrado era vital 
-para las maniobras orbitales. El Sturmanskie se convirtió 
-en símbolo del triunfo soviético en esa competición.
+punto crítico. El Sturmanskie se convirtió en símbolo 
+del triunfo soviético en esa competición.
 
 50 años después, la reedición honra aquel momento 
 histórico. Un reloj que conecta directamente con la 
@@ -92,27 +91,28 @@ clásicas de la época. Cristal mineral como en el original.
 Corona tipo diamante (luego modificada a plana por 
 petición del equipo HdR).
 
-Tres diales opcionales: negro con agujas catedral, 
-blanco con agujas pear originales, y gris aged con 
-agujas pear. Lume envejecido (aged) para autenticidad 
-vintage. Caja de presentación especial en desarrollo.
+HdR pudo elegir entre esfera blanca y negra; Volmax 
+hizo también una gris. Las agujas que propuso HdR 
+gustaron tanto que Volmax las adoptó para su reedición. 
+HdR pidió lume envejecido. Caja de presentación especial.
 
 #pagebreak()
 
 *PERSONALIZACIÓN HdR*
 
 La trasera personalizada HdR presenta diseño exclusivo 
-del foro: silueta de Gagarin y la Vostok 1, estrella 
-soviética, inscripción conmemorativa del vuelo histórico.
+del foro: retrato de Gagarin con el casco CCCP, la 
+leyenda «Юрий Гагарин - Восток 1», las fechas 12-04-1961 
+y 12-04-2011, el logo HdR y el número de la unidad.
 
 Grabado láser de precisión en la tapa ciega. Cada 
 detalle pensado para homenajear el vuelo espacial 
 más importante de la historia. Una pieza única que 
 solo poseen los foreros de HdR.
 
-El dial personalizado combina tipografías cirílicas 
-auténticas con diseño funcional. Agujas tipo catedral 
-mejoradas en tamaño para máxima legibilidad.
+Las esferas son las originales de Volmax: la versión 
+en color crema que pidió HdR no se pudo hacer por 
+coste. La personalización está en la trasera.
 
 #pagebreak()
 
@@ -145,8 +145,8 @@ uso acuático.
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
 El movimiento Poljot 2609 de 17 rubíes es un calibre 
 manual histórico fabricado en Rusia. La trasera grabada muestra a 
-Gagarin y su nave Vostok 1, símbolo eterno del primer 
-vuelo espacial humano. 
+Gagarin y el nombre de su nave, Vostok 1, símbolo eterno 
+del primer vuelo espacial humano. 
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

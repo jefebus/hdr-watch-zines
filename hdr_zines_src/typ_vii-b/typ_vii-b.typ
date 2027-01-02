@@ -73,7 +73,7 @@ del océano.
 ///////////////////////////////////////////////////////////////////////////////
 // 4) EL SUBMARINO TIPO VII-B
 ///////////////////////////////////////////////////////////////////////////////
-*EL TIPO VII-B: ESPINA DORSAL DE LA KREIGSMARINE*
+*EL TIPO VII-B: ESPINA DORSAL DE LA KRIEGSMARINE*
 
 Nunca se habían fabricado tantos submarinos de combate como los Tipo VII.
 Más de 700 unidades convirtieron a esta clase en la espina dorsal de la

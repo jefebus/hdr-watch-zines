@@ -96,7 +96,7 @@ El cristal de zafiro con tratamiento AR interno, la superluminova BGW-9 azul y e
 
 *Mantenimiento:* Limpiar con agua dulce tras contacto con agua salada. Verificar impermeabilidad anualmente.
 
-*Almacenamiento:* Corona desenroscada en posición normal. Evitar campos magnéticos intensos.
+*Almacenamiento:* Corona siempre roscada. Evitar campos magnéticos intensos.
 
 #pagebreak()
 

@@ -29,16 +29,15 @@
 
 *ESPECIFICACIONES TÉCNICAS*
 
-- Caja acero inoxidable 316L de 43mm de diámetro
+- Caja acero 316L de 42,5 mm (bisel 44 mm), 12,7 mm de alto
 - Resistencia: 300 metros
 - Movimiento automático A10 COSC con certificación  individual
 - Cristal de zafiro con AR
 - Bisel unidireccional zafiro
-- Aplicaciones de luminova BGW9 Swiss Made
-- Válvula de helio
+- Superluminova C3 en bisel, índices y agujas
 - Corona roscada
 - Trasera mecanizada y grabada
-- Correa integrada acero
+- Brazalete de acero de 22 mm y correa sailcloth extra
 - Edición limitada 200 unidades con calibres numerados
 #pagebreak()
 
@@ -73,11 +72,11 @@ precisos del mercado.
 
 *DISEÑO Y PRESENCIA*
 
-El Candino Grand Belize combina estética deportiva con elegancia suiza. Su caja de 43mm presenta acabados mixtos: superficies pulidas que contrastan con satinados mate, creando juegos de luz refinados.
+El Candino Grand Belize combina estética deportiva con elegancia suiza. Su caja de 42,5 mm presenta acabados mixtos: superficies pulidas que contrastan con satinados mate, creando juegos de luz refinados.
 
 El bisel unidireccional de zafiro aporta resistencia extrema a los arañazos, superando a los biseles tradicionales de aluminio o cerámica. La esfera equilibrada permite lectura instantánea de la hora, incluso en condiciones submarinas adversas.
 
-La válvula de helio hace del GB un verdadero instrumento profesional, preparado para descompresiones en inmersiones de saturación profunda.
+Sus 300 metros de estanqueidad, certificados en Suiza, hacen del GB un verdadero instrumento profesional de buceo.
 #pagebreak()
 
 *EL LEGADO CANDINO*
@@ -100,9 +99,6 @@ presionar y enroscar nuevamente.
 corona roscada antes de
 sumergir. No manipular
 corona bajo el agua.
-
-*Válvula de helio:* Desenroscar
-tras inmersiones de saturación.
 
 *Bisel:* Girar solo antihorario.
 

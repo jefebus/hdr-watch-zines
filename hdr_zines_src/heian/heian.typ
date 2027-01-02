@@ -40,8 +40,9 @@
 - Movimiento automático Seiko
   NH36A
 - Doble calendario Kanji-Inglés
-- Instant Date (cambio
-  instantáneo)
+- «Instant Date»: guiño a los
+  Seiko de los 70 (sin salto
+  rápido de fecha)
 - Correa de piel negra
 - Hebilla de acero firmada
 - Cepillado y pulido estilo
@@ -118,20 +119,21 @@ dentro.
 
 *EL INSTANT DATE*
 
-La función más especial del
-Heian es el cambio instantáneo
-de fecha a medianoche.
+El nombre no habla de un salto
+rápido de fecha: el NH36A no lo
+tiene. Es un guiño a los anuncios
+de antaño, que usaban «Instant
+Date» para el cambio rápido.
 
-A diferencia de los mecanismos
-convencionales que cambian la
-fecha gradualmente durante horas,
-el NH36A cambia exactamente a las
-12:00. Un clic y es el nuevo día.
+Aquí significa otra cosa: el
+placer de ver el doble calendario
+al mirar la muñeca. Las ventanas
+dobles a las tres eran comunes en
+los Seiko de vestir de los 70 y
+hoy casi se han olvidado.
 
-Esta complicación, heredada de
-los grandes relojes japoneses
-vintage, convierte el Heian en
-algo más que un reloj de vestir.
+Eso convierte el Heian en algo
+más que un reloj de vestir.
 Es un reloj RPTO-GADA: ready to
 put on, go anywhere, do anything.
 
@@ -152,7 +154,7 @@ hora.
 
 *Importante:* No cambiar fecha 
 ni día entre 21:00-03:00. El 
-mecanismo Instant Date está 
+mecanismo de cambio de fecha está 
 activo y puede dañarse.
 
 *Mantenimiento:* Resistente 
@@ -169,12 +171,10 @@ cada 4-5 años.
 })
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-La trasera roscada customizada RSWC presenta grabados con 
-las especificaciones técnicas y el sello del foro. Su 
-diseño rinde homenaje a los clásicos japoneses vintage 
-como el King Seiko, con una estética sobria y elegante. 
-La paz y tranquilidad de la época Heian, grabadas en 
-acero.
+La trasera roscada RSWC lleva un sol naciente y el lema 
+«La pluma es más fuerte que la espada»: el homenaje a la 
+escritura del foro. La paz y tranquilidad de la época 
+Heian, grabadas en acero.
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

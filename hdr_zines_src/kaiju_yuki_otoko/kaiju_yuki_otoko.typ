@@ -67,7 +67,7 @@ La combinación dial/bisel/caja permite infinitas posibilidades de estilo con co
 
 *BISEL Y CAJA: PULIDO Y CERÁMICO*
 
-El bisel es una de las joyas del Kaiju: cerámico, liso (sin estrías), pulido a espejo, con insert cerámico y 120 clicks unidireccionales. Las inserciones luminosas en el bisel permiten su uso en oscuridad.
+El bisel es una de las joyas del Kaiju: acero liso (sin estrías) pulido a espejo, con insert cerámico y 120 clicks unidireccionales. Las inserciones luminosas en el bisel permiten su uso en oscuridad.
 
 La caja combina magistralmente cantos pulidos y superficies cepilladas, creando juegos de luz y sombra.
 

@@ -38,7 +38,7 @@
 
 *Resistencia:* 30 m / 3 ATM
 
-*Esfera:* Diseño original 1976. Plata y azul
+*Esfera:* Diseño original 1976. Plata y azul. Fecha a las 6
 
 *Correa:* 20 mm piel azul militar
 
@@ -92,7 +92,7 @@ Poder de comunidad: 300 foreros de 4 países.
 
 Grabado "Final Edition" en trasera. Último Okeah jamás fabricado.
 
-Sorpresas: gorros polares rusos con pins Poljot, caja especial cartón/geltex.
+Sorpresas: sorteo de 4 gorros polares rusos con pins, caja especial cartón/geltex.
 
 Reloj con alma, hecho por y para nosotros.
 #pagebreak()
@@ -103,7 +103,7 @@ Reloj con alma, hecho por y para nosotros.
 
 *Corona inferior:*
 - Pos. 0 (apretada): marcha
-- Pos. 1: ajuste hora
+- Pos. 1: ajuste hora (la fecha avanza al pasar por medianoche)
 
 *Pulsadores:*
 - Superior: Start/Stop

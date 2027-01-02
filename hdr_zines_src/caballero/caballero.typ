@@ -43,7 +43,7 @@ El Sol y Sombra Caballero presenta una caja cuadrada de 35 × 34 mm en acero ino
 Su espesor de 13,2 mm mantiene proporciones equilibradas.
 Los 46 milímetros de altura entre asas lo hacen versátil y cómodo.
 
-La esfera cuenta con un diseño minimalista de dos tonos que juega con la dualidad Sol y Sombra.
+La esfera nacarada tiene un diseño sobrio y minimalista.
 Los índices aplicados en forma de barritas actúan como guías para las agujas.
 El fechador se sitúa a las 3.
 
@@ -54,8 +54,8 @@ La tapa trasera con cristal permite admirar el movimiento Sellita SW-200.
 
 *LA ESFERA*
 
-La esfera del Caballero presenta un delicado acabado plateado con 
-textura rayos de sol que captura la luz de manera singular.
+La esfera del Caballero presenta un delicado acabado nacarado
+que captura la luz de manera singular.
 
 Las agujas dauphine pulidas se deslizan elegantemente sobre los índices 
 aplicados, también pulidos y ligeramente curvados, creando una lectura 
@@ -64,8 +64,8 @@ precisa y refinada.
 La ventana de fecha a las 3 cuenta con un marco metálico pulido que 
 aporta distinción. El logo Sol y Sombra está aplicado en la esfera.
 
-Los tres acabados disponibles (Clásico, Deportivo y Moderno) se 
-reflejan en la esfera, dando a cada versión un carácter único.
+Los tres acabados (Clásico, Deportivo y Moderno) comparten esfera
+y se distinguen por la combinación de caja, agujas e índices.
 
 #pagebreak()
 

@@ -32,7 +32,7 @@
 
 *Caja:* Acero 316L Swiss Grade.
 Doble corona roscada con lumen
-C3. 42mm × 49mm × 14.8mm. 200m.
+C3. 42mm × 49mm × 15.8mm. 200m.
 
 *Cristal:* Doble zafiro domed con
 tratamiento antirreflectante.
@@ -46,8 +46,9 @@ rubíes. Certificación Glashütte.
 
 *Variantes:* Challenger Deep
 (esfera azul) y Devil's Eye
-(esfera negra/roja).
+(esfera negra).
 
+*Correa:* piel negra, hebilla RSWC.
 *Trasera:* Grabado oil press con
 profundidad 10.929m o pez
 linterna luminoso.

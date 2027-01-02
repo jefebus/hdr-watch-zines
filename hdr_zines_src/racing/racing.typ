@@ -104,7 +104,7 @@ los monoplazas de la época.
 // Page 5 - ExoMars y Moeris Lacus
 *EXOMARS: BUSCANDO VIDA*
 
-Misión de la ESA y NASA para
+Misión de la ESA (con Roscosmos) para
 buscar vida en Marte. La sonda
 ExoMars Trace Gas Orbiter busca
 metano y otros gases que puedan
@@ -164,8 +164,8 @@ oscuridad prolongada.
 inicia/para. Botón inferior
 reinicia a cero. Trotadora
 naranja mide segundos.
-Subesferas: minutos (9h) y
-horas (3h).
+Subesferas: minutos crono (6h),
+24 h (3h), segundos (9h).
 
 *Mantenimiento*: Revisar
 estanqueidad cada 2 años.

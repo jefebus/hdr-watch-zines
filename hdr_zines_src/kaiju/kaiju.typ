@@ -153,11 +153,12 @@ Revisión cada 3-5 años recomendable.
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
 *RSWC Kaiju*  
 
-Tokio en la trasera. 
+Trasera de Girolamo: skyline de Tokio,
+«1 de 50 garras» y una cita de Nietzsche. 
 Bestias en la historia.  
 Un monstruo trágico hecho acero.
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[
-_Sol y Sombra · Hablemos de Relojes_
+_RSWC · Hablemos de Relojes_
 ])

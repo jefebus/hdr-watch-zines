@@ -37,8 +37,9 @@
 - Cristal: Mineral reforzado
 - Corona: Izquierda o derecha (opcional)
 - Correa: 24 mm vintage leather
-- Resistencia: 200m profesional
+- Resistencia: >100 m (marcado en la esfera)
 - Serie: 25 unidades (15 x 194 + 10 x 195)
+- Trasera: monobloque (sin tapa), logo HdR grabado
 - Garantía: 1 año fabricante
 
 #pagebreak()
@@ -48,29 +49,28 @@
 El Agat 194 4C monta movimiento Vostok 2409 de carga 
 manual. Calibre robusto de fabricación rusa, diseñado 
 para condiciones extremas. 17 rubíes, frecuencia 
-18.000 A/h, reserva de marcha 40 horas.
-1
+19.800 A/h, reserva de marcha de unas 40 horas.
 Caja maciza de 46 mm inspirada en los divers militares 
 soviéticos de los años 60. Construcción sobredimensionada 
 típica de la relojería de buceo rusa profesional.
 
-Corona a rosca con protección integrada. Bisel 
-unidireccional con 120 clicks precisos. Dial negro 
-mate con índices triangulares luminosos de máxima 
-visibilidad bajo el agua.
+Corona protegida por un tapón roscado (la «cantimplora») 
+que la cubre por completo. Bisel atornillado con estrías. 
+Dial negro mate con índices luminosos de gran legibilidad 
+bajo el agua.
 
 #pagebreak()
 
 *MODELO 195 4C - AUTOMÁTICO*
 
 El Agat 195 4C equipa movimiento Vostok 2415 automático. 
-Mismo calibre base que el 2409 pero con rotor automático 
-bidireccional. Fiabilidad legendaria en ambientes hostiles.
+Calibre de la misma familia que el 2409, con rotor de 
+carga automática. 31 rubíes, 19.800 A/h. Fiabilidad 
+legendaria en ambientes hostiles.
 
-Carga automática mediante rotor visible en trasera 
-decorada. Sistema antichoque y antimagnético. Hacking 
-seconds (parada de segundera al extraer corona) para 
-sincronización precisa.
+Caja monobloque sin tapa trasera: el movimiento se monta 
+por delante. Sistema antichoque. Sin parada de segundero, 
+como es habitual en los Vostok.
 
 Mismo diseño de caja que el 194 4C. Opción de elegir 
 posición de corona: derecha (clásica) o izquierda 
@@ -81,18 +81,17 @@ en brazo derecho).
 
 *PROYECTO ZLATOUST / HdR*
 
-Noviembre 2014: HdR contacta con la manufacture Agat 
-en Zlatoust para reeditar estos legendarios divers. 
-Primer intento fallido, pero negociaciones retomadas 
-con éxito meses después.
+2013: primer intento de traer estos Agat, que no llegó 
+a buen puerto. Noviembre 2014: HdR vuelve a contactar 
+con Agat y consigue mantener el precio del año anterior.
 
-Importación directa desde Rusia evitando intermediarios. 
-Contrato de compra detallado con Agat. Transparencia 
-total: documentación disponible para compradores.
+Importación a través de una empresa colaboradora, sin 
+beneficio para ella: 325 € por reloj, con 10 € para el 
+mantenimiento del foro. Entrega en enero de 2015.
 
 Serie extremadamente limitada: solo 25 unidades totales 
 (15 modelo 194 manual + 10 modelo 195 automático). 
-Numeración personalizada para coleccionistas HdR.
+Prueba de grabado con el logo HdR en la trasera.
 
 #pagebreak()
 
@@ -118,19 +117,16 @@ acero macizo, construcción indestructible.
 *INSTRUCCIONES DE USO*
 
 *Modelo 194 (Manual):* Girar corona sentido horario 
-40-50 vueltas. Reserva 40 horas. Cuerda diaria recomendada. 
+40-50 vueltas. Reserva unas 40 horas. Cuerda diaria recomendada. 
 NO forzar al sentir resistencia.
 
-*Modelo 195 (Automático):* Carga mediante rotor bidireccional. 
+*Modelo 195 (Automático):* Carga mediante rotor. 
 Dar 30 vueltas iniciales. Llevar muñeca mantiene carga. 
-Hacking seconds permite sincronización precisa.
+Sin parada de segundero.
 
-*Bisel unidireccional:* 120 clicks. Girar solo sentido 
-antihorario. Alinear marca cero con minutero para medir 
-tiempo transcurrido. Uso buceo: marcar tiempo fondo.
-
-*Resistencia 200m:* Corona enroscada obligatoria. Comprobar 
-antes inmersiones. NO operar corona bajo agua. Enjuagar 
+*Protector de corona:* Enroscar el tapón antes de mojar el 
+reloj. En uso diario, no apretarlo con fuerza para no 
+aplastar la junta. NO operar corona bajo agua. Enjuagar 
 agua dulce tras uso marino.
 
 #pagebreak()

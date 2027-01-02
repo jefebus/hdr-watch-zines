@@ -31,7 +31,7 @@
 *ESPECIFICACIONES TÉCNICAS*
 
 - Caja cromada de 36mm
-- Grosor: 8,0mm (versión 2021: acero, 37.6mm)
+- Grosor: 8,0mm
 - Entre garras: 20mm
 - Lug to lug: 44mm
 - Movimiento mecánico manual Luch 1801.1
@@ -40,8 +40,8 @@
 - Frecuencia: 21.600 alt/h
 - Reserva de marcha: 38-43h
 - Cristal mineral
-- Resistencia al agua: 10 ATM (versión 2021)
-- Ventana de exhibición trasera
+- No resistente al agua
+- Trasera de acero, ciega
 
 Disponible en diales champán y negro metalizado.
 #pagebreak()
@@ -59,7 +59,8 @@ El calibre 1801.1 es el último
 movimiento mecánico que fabrica
 Luch, heredero de siete décadas
 de tradición relojera soviética.
-Una pieza de producción limitada.
+200 unidades para HdR, con
+«HdR ФОРУМ» en la esfera.
 
 Dos diales disponibles: champán
 elegante y negro metalizado
@@ -108,14 +109,14 @@ Siete décadas de historia.
 *DISEÑO Y EXPERIENCIA*
 
 El Luch seduce por su modestia.
-Su tamaño compacto (36-37.6mm)
+Su tamaño compacto (36mm)
 es perfecto para muñecas
-discretas. El dial blanco cobra
+discretas. La esfera cobra
 vida con cirílicos: el rayo
 bajo las 12h y las joyas en 6h.
 
-La ventana trasera revela el
-movimiento, práctica y decorativa.
+La trasera de acero, ciega, lleva
+el logo de Luch.
 El sonido al dar cuerda es
 magnífico, aunque transmite
 fragilidad en solo 20 vueltas.
@@ -140,8 +141,8 @@ Ajustar hora: tirar suavemente
 de corona y girar. La aguja marca
 horas, cada división son 5 min.
 
-Versión cromada: no resistente.
-Versión 2021 acero: 3 ATM.
+Caja cromada: no es resistente
+al agua.
 Revisión cada 3-5 años.
 #pagebreak()
 
@@ -154,7 +155,7 @@ Revisión cada 3-5 años.
 La tapa oculta el calibre 1801.1, un movimiento 
 diminuto con 70 años de historia. Los caracteres cirílicos 
 identifican el fabricante: Луч (Luch, que significa "rayo" en 
-bielorruso). 
+ruso). 
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

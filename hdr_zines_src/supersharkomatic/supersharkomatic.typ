@@ -32,7 +32,7 @@
 - Lug to lug: 46,5 mm
 - Tapa a rosca con grabado *oil press* (en relieve)
 - Corona a rosca
-- Bisel de aluminio bi-direccional, 120 pasos
+- Bisel de aluminio unidireccional, 120 pasos
 - Movimiento automático PT5000 (clon ETA 2824-2)
 - Cristal de zafiro sobredimensionado con triple AR interno
 - Esfera y agujas con Super-LumiNova Swiss C3 (verde)
@@ -76,7 +76,7 @@ Supersharkomatic no pretende copiar: interpreta. Parte del "oscuro reloj" del oc
 de 1975 y lo adapta a los gustos actuales, manteniendo el espíritu de los divers clásicos.
 
 El conjunto se apoya en proporciones contenidas (41 mm), lug-to-lug equilibrado (46,5 mm) y caja fabricada
-en 316L. El bisel bi-direccional de 120 pasos aporta tacto preciso, mientras que la opción con o sin
+en 316L. El bisel unidireccional de 120 pasos aporta tacto preciso, mientras que la opción con o sin
 *cyclops* refuerza el juego entre fidelidad y preferencia personal.
 
 La trasera roscada con grabado en relieve remata el carácter de herramienta RSWC.
@@ -114,8 +114,8 @@ completo cada 4–5 años para mantener precisión.
 #image("supersharkomatic_back.jpeg", width: 100%, height: 50%, fit: "cover")
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-Proyecto comunitario RSWC (HdR). Serie limitada de 150 unidades, con dos variantes: *Cyclops “Original”* y
-*Standard*.
+Proyecto comunitario RSWC (HdR). 150 unidades en negro y una edición final de 44 en azul sunray, ambas con o
+sin *cyclops*.
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

@@ -50,8 +50,8 @@
 
 El Suite Iberia presenta una caja de 37 milímetros de 
 diámetro con acabado en acero inoxidable 316L. Su espesor 
-de 11,4 milímetros mantiene proporciones armoniosas. 
-Los 42 milímetros de altura lo hacen cómodo en cualquier 
+de 12 milímetros mantiene proporciones armoniosas. 
+Los 42 milímetros de asa a asa lo hacen cómodo en cualquier 
 muñeca.
 
 La esfera cuenta con un patrón en malla profunda que

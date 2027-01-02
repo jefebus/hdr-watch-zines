@@ -33,16 +33,17 @@
 
 - Modelo: Scaphandre III
 - Base: Steeldive SD1985
-- Caja: acero 316L Turtle
+- Caja: acero 316L cojín
 - Diámetro: 44 mm
 - Grosor: 13,85 mm
 - L2L: 50 mm / Paso: 22 mm
-- Bisel cerámico azul
+- Bisel cerámico
 - Cristal zafiro AR interno
 - Hermeticidad: 1200 m
 - Movimiento: Seiko NH35
 - Lumen: BGW9 azul
-- Corona roscada 4h
+- Corona roscada a las 9
+- Válvula de helio
 - Brazalete Superengineer
 - Extra: 2 correas goma
 #pagebreak()
@@ -60,7 +61,7 @@ monobloque. 1000m, equipo
 Cousteau.
 
 2023: Scaphandre III. Cierre
-de la saga. 44 mm Turtle.
+de la saga. 44 mm cojín.
 1200m, equilibrio perfecto.
 
 Tres capítulos. Una pasión:
@@ -68,21 +69,21 @@ el abismo.
 #pagebreak()
 
 // Diseño
-*DISEÑO TURTLE*
+*DISEÑO*
 
-La caja Turtle evoca las
-formas orgánicas de los
-divers japoneses clásicos.
-Curvas suaves, protección
-natural de corona a las 4.
+Caja cojín asimétrica que
+evoca el prototipo Omega de
+los 70 (vía Crepas Megamatic).
+Corona grande a las 9,
+protegida por la caja.
 
-Dial azul profundo con índices
-aplicados y agujas anchas.
-Fecha a las 3 enmarcada.
+Agujas fieles al prototipo:
+horaria naranja en cuña.
+Fecha a las 3, disco negro.
 
-Bisel cerámico azul con
-marcas luminosas BGW9 en todo
-el perímetro. Inserto con
+Bisel cerámico con marcas
+luminosas BGW9 en todo el
+perímetro. Inserto con
 números cada 10 minutos.
 
 Cristal zafiro abombado con
@@ -110,9 +111,9 @@ trabaja al 3%. Sobre-diseño
 para décadas.
 
 NH35: 21.600 vph, 41h
-reserva. Juntas triple
-grosor. Un Scaphandre no
-falla.
+reserva. Corona bien
+roscada siempre: es la
+clave de la estanqueidad.
 #pagebreak()
 
 // Proyecto
@@ -130,7 +131,7 @@ entusiastas.
 45mm Seamaster 1000
 
 *Scaphandre III* (2023)
-44mm Turtle master
+44mm, guiño al prototipo Omega
 #pagebreak()
 
 // Instrucciones
@@ -160,9 +161,11 @@ Evitar golpes e imanes.
 })
 
 #place(top + left, dx: 5mm, dy: 45mm, box(width: 100% - 10mm, text(black, size: 7pt)[
-Fondo grabado numerado. Forma
-Turtle, 1200m. Capítulo final
-de la saga. Legado Cousteau.
+Fondo: buzo, banco de peces y
+la cita de Cousteau «La mer,
+une fois qu'elle a vous jeté un
+sort...». En la estrella, 93:
+las unidades fabricadas.
 ]))
 
 #place(bottom + left, dx: 5mm, dy: -5mm, text(black, size: 7pt)[

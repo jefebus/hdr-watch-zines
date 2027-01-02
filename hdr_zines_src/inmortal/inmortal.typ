@@ -123,8 +123,8 @@ Donde el chapado era de 10 micras, ahora el IP coating
 es ultra longevo. Donde el cristal era de plástico, 
 ahora es zafiro domed con AR.
 
-*Serie limitada a 150 unidades*\
-80 Clásico · 41 Deportivo · 19 Moderno
+*Serie limitada a 80 unidades*\
+en versiones Clásico, Deportivo y Moderno
 
 #pagebreak()
 

@@ -31,11 +31,11 @@
 *ESPECIFICACIONES TÉCNICAS*
 
 - Modelos: X002 (dial blanco), X014 (dial negro)
-- Movimiento: Seagull ST-2542 manual decorado
+- Movimiento: Seagull ST-2542 automático, perlado
 - Caja: Acero 316L
 - Trasera: Vista con aro metálico
 - Correa: Símil piel negra
-- Reserva: Indicador de marcha visible
+- Indicador de reserva de marcha
 - Dial: Personalizado HdR
 - Año: 2009
 #pagebreak()
@@ -61,20 +61,19 @@ coordinada desde Asia.
 
 *MOVIMIENTO SEAGULL ST-2542*
 
-El ST-2542 representa cumbre ingeniería relojera 
-china años 2000. Basado en ETA 6497 suizo, fabricado 
-íntegramente en Tianjin Seagull Watch Factory. 
-Movimiento manual cuerda, 17 rubíes, 18.000 A/h.
+El ST-2542 es un calibre automático de la familia 
+ST25, diseñado y fabricado por Tianjin Seagull. 
+34 rubíes, 21.600 A/h, unos 45 horas de reserva, 
+segundero pequeño e indicador de reserva de marcha.
 
-Decoración perlado visible: puente principal con 
-Côtes de Genève modificado. Tornillos azulados, 
-grabado "Seagull". Reserva 42 horas. Calibre robusto 
-fiable diseñado servicio prolongado.
+Decoración perlada visible a través de la trasera. 
+Calibre robusto y fiable, pensado para un servicio 
+prolongado.
 
 Trasera vista permite admirar mecánica completa. 
-Aro metálico garantiza estabilidad con golpes. 
-Volante grande visible oscilando. Hipnótico 
-espectáculo mecánico accesible.
+Un aro metálico sujeta el calibre dentro de la caja. 
+Rotor y volante a la vista. Hipnótico espectáculo 
+mecánico accesible.
 
 #pagebreak()
 
@@ -118,10 +117,10 @@ pura: nada superfluo, todo necesario.
 
 *INSTRUCCIONES DE USO*
 
-*Carga manual:* Girar corona sentido horario hasta 
-sentir resistencia (NO forzar). 30-40 vueltas carga 
-completa. Reserva 42 horas. Dar cuerda diariamente 
-mismo horario.
+*Carga:* Automática con el movimiento de la muñeca. 
+Admite cuerda manual girando la corona (20-30 vueltas). 
+Reserva unas 45 horas; el indicador muestra la cuerda 
+restante.
 
 *Ajuste hora:* Tirar corona una posición. Girar para 
 ajustar hora. Empujar corona al terminar.
