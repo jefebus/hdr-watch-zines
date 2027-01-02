@@ -1,5 +1,5 @@
-// Núcleo común de las tres propuestas: carga de datos, vocabulario en tres idiomas,
-// formatos, rutas de imágenes, texto de los zines, lector de páginas y esquema a escala.
+// Núcleo de la web: carga de datos, vocabulario en tres idiomas, formatos, rutas de imágenes,
+// texto de los zines, lector de páginas y esquema a escala.
 // Todo lo que se enseña sale de zines_data.json y de los .typ: aquí no hay datos escritos a mano.
 (function (global) {
   'use strict';
@@ -8,7 +8,7 @@
   var HDR = global.HDR = {};
 
   // ---------------------------------------------------------------------------
-  // Vocabulario (el mismo que ya usan index, timeline y watch)
+  // Vocabulario de los datos (colecciones, estados, movimientos, complicaciones, ficha)
   // ---------------------------------------------------------------------------
   var VOCAB = {
     es: {
@@ -44,8 +44,8 @@
       },
       groups: { caja: 'Caja', movimiento: 'Movimiento', proyecto: 'Proyecto' },
       noPrice: 'No disponible', singleVariant: 'Edición única', noData: 'Sin dato',
-      page: 'Página', of: 'de', close: 'Cerrar', prev: 'Anterior', next: 'Siguiente',
-      units: 'uds.', total: 'Total'
+      page: 'Página', close: 'Cerrar', prev: 'Anterior', next: 'Siguiente',
+      total: 'Total', family: 'familia'
     },
     de: {
       locale: 'de-DE',
@@ -80,8 +80,8 @@
       },
       groups: { caja: 'Gehäuse', movimiento: 'Werk', proyecto: 'Projekt' },
       noPrice: 'Nicht verfügbar', singleVariant: 'Einzelausgabe', noData: 'Keine Angabe',
-      page: 'Seite', of: 'von', close: 'Schließen', prev: 'Zurück', next: 'Weiter',
-      units: 'Stk.', total: 'Gesamt'
+      page: 'Seite', close: 'Schließen', prev: 'Zurück', next: 'Weiter',
+      total: 'Gesamt', family: 'Familie'
     },
     en: {
       locale: 'en-GB',
@@ -116,8 +116,8 @@
       },
       groups: { caja: 'Case', movimiento: 'Movement', proyecto: 'Project' },
       noPrice: 'Not available', singleVariant: 'Single edition', noData: 'No data',
-      page: 'Page', of: 'of', close: 'Close', prev: 'Previous', next: 'Next',
-      units: 'units', total: 'Total'
+      page: 'Page', close: 'Close', prev: 'Previous', next: 'Next',
+      total: 'Total', family: 'family'
     }
   };
 
@@ -125,6 +125,7 @@
   HDR.LANES = ['rswc', 'sys', 'roquina', 'otros'];
   // En las gráficas solo hay tres colecciones, como en la web actual: el resto cuenta como Otros.
   HDR.GROUPS = ['rswc', 'sys', 'otros'];
+  HDR.LANGS = ['es', 'de', 'en'];
 
   function stored(key) {
     try { return global.localStorage.getItem(key); } catch (e) { return null; }
@@ -135,10 +136,12 @@
   HDR.stored = stored;
   HDR.store = store;
 
+  // El idioma se recuerda con la misma clave que ya usaba la web (preferredLanguage).
   HDR.lang = 'es';
-  HDR.initLang = function (allowed) {
+  HDR.initLang = function () {
     var saved = stored('preferredLanguage');
-    HDR.lang = saved && (allowed || ['es', 'de', 'en']).indexOf(saved) !== -1 ? saved : 'es';
+    HDR.lang = VOCAB[saved] ? saved : 'es';
+    global.document.documentElement.lang = HDR.lang;
     return HDR.lang;
   };
   HDR.setLang = function (lang) {
@@ -169,12 +172,6 @@
   HDR.val = function (z, field) { return isNum(z[field]) && z[field] > 0 ? z[field] : null; };
 
   HDR.sum = function (list) { return list.reduce(function (a, b) { return a + b; }, 0); };
-  HDR.median = function (list) {
-    if (!list.length) return null;
-    var s = list.slice().sort(function (a, b) { return a - b; });
-    var mid = Math.floor(s.length / 2);
-    return s.length % 2 ? s[mid] : (s[mid - 1] + s[mid]) / 2;
-  };
 
   function fmtNumber(v, digits) {
     var opts = { maximumFractionDigits: digits === undefined ? 1 : digits, useGrouping: 'always' };
@@ -188,13 +185,7 @@
     mm: function (v) { return fmtNumber(v, 1) + '\u00a0mm'; },
     m: function (v) { return fmtNumber(v, 0) + '\u00a0m'; },
     eur: function (v) { return fmtNumber(v, 0) + '\u00a0€'; },
-    deg: function (v) { return fmtNumber(v, 1) + '°'; },
-    // 1.788.222 € -> 1,79 M€
-    eurShort: function (v) {
-      if (v >= 1e6) return fmtNumber(v / 1e6, 2) + '\u00a0M€';
-      if (v >= 1e4) return fmtNumber(v / 1e3, 0) + '\u00a0k€';
-      return fmtNumber(v, 0) + '\u00a0€';
-    }
+    deg: function (v) { return fmtNumber(v, 1) + '°'; }
   };
 
   // ---------------------------------------------------------------------------
@@ -204,12 +195,9 @@
     z.lane = z.lane_id || 'otros';
     z.group = z.lane === 'rswc' || z.lane === 'sys' ? z.lane : 'otros';
     z.hasZine = z.has_zine !== false;
-    z.unitsList = Array.isArray(z.units) ? z.units.filter(isNum) : [];
-    z.unitsTotal = HDR.sum(z.unitsList);
+    z.unitsTotal = HDR.sum(Array.isArray(z.units) ? z.units.filter(isNum) : []);   // para la ficha del reloj
     z.caliber = Array.isArray(z.movement_id) ? z.movement_id.join(' / ') : (z.movement_id || '');
     z.when = z.year + ((z.month || 1) - 1) / 12;
-    z.ym = z.year + '-' + String(z.month || 1).padStart(2, '0');
-    z.volume = isNum(z.price) && z.unitsTotal ? z.price * z.unitsTotal : null;
     z.hay = HDR.norm([z.title, z.brand, z.model, z.id, z.caliber, z.movement_company,
       (z.models || []).join(' '), z.description_es, z.description_de, z.description_en].join(' '));
     return z;
@@ -272,8 +260,8 @@
     var raw = Array.isArray(movementId) ? movementId.join(' / ') : String(movementId || '');
     var n = raw.replace(/ /g, '').toUpperCase();
     if (n === '2409/2415' || n === '2415') return '2409 / 2415';
-    if (['TY3620-2', 'ST3600', 'ST3620', 'ST3621'].indexOf(n) !== -1) return 'ST36 (familia)';
-    if (['ST17', 'ST1700', 'ST1701'].indexOf(n) !== -1) return 'ST17 / ST1701 (familia)';
+    if (['TY3620-2', 'ST3600', 'ST3620', 'ST3621'].indexOf(n) !== -1) return 'ST36 (' + HDR.v().family + ')';
+    if (['ST17', 'ST1700', 'ST1701'].indexOf(n) !== -1) return 'ST17 / ST1701 (' + HDR.v().family + ')';
     if (['ST19', 'ST-19', 'ST1901', 'ST-1901'].indexOf(n) !== -1) return 'ST19 / ST1901';
     if (n === '46943') return '46943 (?)';
     return raw;
@@ -334,11 +322,12 @@
     folding: A.folding
   };
 
-  // Enlace de descarga: en el repositorio descarga el PDF; empaquetado abre el de la web publicada.
-  HDR.pdfLink = function (z, cls, label) {
+  // Enlace al PDF del zine: lo descarga, salvo que la ruta apunte a otro sitio.
+  HDR.pdfLink = function (z, cls, label, aria) {
     var p = HDR.url.pdf(z);
     if (!p) return '';
     var attrs = p.external ? ' target="_blank" rel="noopener"' : ' download';
+    if (aria) attrs += ' aria-label="' + esc(aria) + '"';
     return '<a class="' + cls + '" href="' + esc(p.href) + '"' + attrs + '>' + label + '</a>';
   };
 
@@ -438,22 +427,20 @@
   };
 
   // ---------------------------------------------------------------------------
-  // Agregados para las gráficas
+  // Recuentos para las gráficas
   // ---------------------------------------------------------------------------
   function emptyBy() { return { rswc: 0, sys: 0, otros: 0 }; }
 
-  // Proyectos, unidades y volumen (unidades × precio de salida) por año y colección.
+  // Proyectos por año y colección.
   HDR.yearly = function (list) {
     var years = list.map(function (z) { return z.year; }).filter(isNum);
     if (!years.length) return [];
     var min = Math.min.apply(null, years), max = Math.max.apply(null, years), rows = [];
-    for (var y = min; y <= max; y++) rows.push({ year: y, n: emptyBy(), units: emptyBy(), volume: emptyBy(), items: [] });
+    for (var y = min; y <= max; y++) rows.push({ year: y, n: emptyBy(), items: [] });
     list.forEach(function (z) {
       if (!isNum(z.year)) return;
       var row = rows[z.year - min];
       row.n[z.group] += 1;
-      row.units[z.group] += z.unitsTotal;
-      if (z.volume) row.volume[z.group] += z.volume;
       row.items.push(z);
     });
     return rows;
@@ -493,24 +480,10 @@
     });
   };
 
-  // Posición de un valor dentro de la lista: cuántos quedan por debajo (0–1).
-  HDR.rank = function (values, value) {
-    if (!values.length) return null;
-    var below = values.filter(function (v) { return v < value; }).length;
-    var same = values.filter(function (v) { return v === value; }).length;
-    return (below + same / 2) / values.length;
-  };
-
-  HDR.totals = function (list) {
+  // Primer y último año de una lista de proyectos.
+  HDR.yearSpan = function (list) {
     var years = list.map(function (z) { return z.year; }).filter(isNum);
-    return {
-      projects: list.length,
-      zines: list.filter(function (z) { return z.hasZine; }).length,
-      units: HDR.sum(list.map(function (z) { return z.unitsTotal; })),
-      volume: HDR.sum(list.map(function (z) { return z.volume || 0; })),
-      yearMin: years.length ? Math.min.apply(null, years) : null,
-      yearMax: years.length ? Math.max.apply(null, years) : null
-    };
+    return { min: years.length ? Math.min.apply(null, years) : null, max: years.length ? Math.max.apply(null, years) : null };
   };
 
   // ---------------------------------------------------------------------------
@@ -690,7 +663,7 @@
       el.querySelector('.rd-close').addEventListener('click', HDR.reader.close);
       el.addEventListener('click', function (e) { if (e.target === el || e.target.classList.contains('rd-stage')) HDR.reader.close(); });
       function onKey(e) {
-        if (e.key === 'Escape') { HDR.reader.close(); }
+        if (e.key === 'Escape') { e.stopPropagation(); HDR.reader.close(); }   // no cierra también la ficha de debajo
         else if (e.key === 'ArrowLeft') { go(current - 1); e.preventDefault(); }
         else if (e.key === 'ArrowRight') { go(current + 1); e.preventDefault(); }
       }

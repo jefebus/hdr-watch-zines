@@ -1,5 +1,5 @@
-// Los análisis de la página de estadísticas, rehechos con las formas de charts.js.
-// Cada análisis sabe dibujarse y dar su tabla; cada propuesta decide dónde y cómo lo enseña.
+// Las gráficas de la web, hechas con las formas de charts.js.
+// Cada una sabe dibujarse y dar su tabla; app.js decide dónde y cómo se enseña.
 // Las frases llevan cifras calculadas de los datos en el momento: no hay números escritos a mano.
 (function (global) {
   'use strict';
@@ -9,23 +9,17 @@
 
   var TXT = {
     es: {
-      groups: { evolucion: 'Año a año', medidas: 'Medidas de la caja', precio: 'Precio y tirada', movimiento: 'Movimiento y funciones' },
+      groups: { evolucion: 'Año a año', caja: 'Caja', movimiento: 'Movimiento y funciones' },
       perYear: 'Por año', cumulative: 'Acumulado',
       table: { show: 'Ver tabla', hide: 'Ocultar tabla' },
       pick: 'Pulsa para abrir la ficha', filter: 'Pulsa para filtrar',
       more: 'Ver todos', less: 'Ver menos',
-      year: 'Año', watch: 'Reloj', watches: 'relojes', projects: 'Proyectos', median: 'Mediana',
-      variants: 'Variantes', and: 'y', over: 'más de {v}',
-      proyectos: { title: 'Proyectos por año', titleCum: 'Proyectos acumulados', desc: '{n} proyectos entre {y0} y {y1}. El año con más lanzamientos es {peak}, con {peakN}.' },
-      unidades: { title: 'Unidades por año', titleCum: 'Unidades acumuladas', desc: '{units} unidades producidas en total. El año con más es {peak}: {peakN}.' },
-      volumen: { title: 'Volumen contratado por año', titleCum: 'Volumen contratado acumulado', desc: 'Unidades por precio de salida: {vol} en total.', note: 'Sin precio o sin unidades conocidas: {names}.' },
+      year: 'Año', watch: 'Reloj', watches: 'relojes', median: 'Mediana',
+      proyectos: { title: 'Proyectos por año', titleCum: 'Proyectos acumulados', desc: '{n} proyectos entre {y0} y {y1}. El año con más proyectos es {peak}, con {peakN}.' },
       diametro: { title: 'Diámetro de la caja', desc: 'Cada punto es un reloj. La mitad mide entre {q1} y {q3}; la mediana es {med}.' },
       l2l: { title: 'Diámetro y lug to lug', desc: '{n} de {total} proyectos tienen anotado el lug to lug.' },
       grosor: { title: 'Diámetro y grosor', desc: '{n} de {total} proyectos tienen anotado el grosor; la mediana es {med}.' },
       correa: { title: 'Diámetro y ancho de correa', desc: 'Cada fila es un ancho de correa y cada punto, un reloj según su diámetro. El ancho más común es {top}.' },
-      precio: { title: 'Precio de salida', desc: 'Cada punto es un proyecto, en tramos de 25 €. La mediana es {med}.' },
-      precioAno: { title: 'Precio de salida a lo largo de los años', desc: 'Cada punto es un proyecto, colocado en su fecha de presentación.', note: 'Fuera de la escala: {names}.' },
-      tirada: { title: 'Unidades por proyecto', desc: 'De mayor a menor tirada. Los cortes de cada barra separan sus variantes.' },
       tipo: { title: 'Tipo de movimiento', desc: 'El más habitual es {top}: {topN} de {total} proyectos.' },
       fabricante: { title: 'Fabricante del calibre', desc: '{a} y {b} suman {n} de los {total} proyectos.' },
       complicaciones: { title: 'Complicaciones', desc: 'Un reloj puede tener varias. Las funciones de los módulos digitales se cuentan juntas como «Digital».' },
@@ -34,23 +28,17 @@
       angulo: { title: 'Ángulo de levante por calibre', desc: 'Tabla de consulta: cada calibre con su ángulo y los relojes que lo montan.', note: '≈ ángulo supuesto o sin confirmar, según la nota de cada reloj.', cols: ['Calibre', 'Ángulo', 'Relojes'] }
     },
     de: {
-      groups: { evolucion: 'Jahr für Jahr', medidas: 'Gehäusemaße', precio: 'Preis und Auflage', movimiento: 'Werk und Funktionen' },
+      groups: { evolucion: 'Jahr für Jahr', caja: 'Gehäuse', movimiento: 'Werk und Funktionen' },
       perYear: 'Pro Jahr', cumulative: 'Kumuliert',
       table: { show: 'Tabelle zeigen', hide: 'Tabelle ausblenden' },
       pick: 'Klicken, um das Datenblatt zu öffnen', filter: 'Klicken zum Filtern',
       more: 'Alle anzeigen', less: 'Weniger anzeigen',
-      year: 'Jahr', watch: 'Uhr', watches: 'Uhren', projects: 'Projekte', median: 'Median',
-      variants: 'Varianten', and: 'und', over: 'über {v}',
-      proyectos: { title: 'Projekte pro Jahr', titleCum: 'Projekte kumuliert', desc: '{n} Projekte zwischen {y0} und {y1}. Das Jahr mit den meisten Starts ist {peak} mit {peakN}.' },
-      unidades: { title: 'Stückzahl pro Jahr', titleCum: 'Stückzahl kumuliert', desc: 'Insgesamt {units} produzierte Stück. Das stärkste Jahr ist {peak}: {peakN}.' },
-      volumen: { title: 'Auftragsvolumen pro Jahr', titleCum: 'Auftragsvolumen kumuliert', desc: 'Stückzahl mal Startpreis: insgesamt {vol}.', note: 'Ohne Preis oder ohne bekannte Stückzahl: {names}.' },
+      year: 'Jahr', watch: 'Uhr', watches: 'Uhren', median: 'Median',
+      proyectos: { title: 'Projekte pro Jahr', titleCum: 'Projekte kumuliert', desc: '{n} Projekte zwischen {y0} und {y1}. Das Jahr mit den meisten Projekten ist {peak} mit {peakN}.' },
       diametro: { title: 'Gehäusedurchmesser', desc: 'Jeder Punkt ist eine Uhr. Die Hälfte misst zwischen {q1} und {q3}; der Median liegt bei {med}.' },
       l2l: { title: 'Durchmesser und Bandanstoß-Länge', desc: 'Bei {n} von {total} Projekten ist die Bandanstoß-Länge erfasst.' },
       grosor: { title: 'Durchmesser und Höhe', desc: 'Bei {n} von {total} Projekten ist die Höhe erfasst; der Median liegt bei {med}.' },
       correa: { title: 'Durchmesser und Bandbreite', desc: 'Jede Zeile ist eine Bandbreite, jeder Punkt eine Uhr nach ihrem Durchmesser. Am häufigsten ist {top}.' },
-      precio: { title: 'Startpreis', desc: 'Jeder Punkt ist ein Projekt, in Schritten von 25 €. Der Median liegt bei {med}.' },
-      precioAno: { title: 'Startpreis im Lauf der Jahre', desc: 'Jeder Punkt ist ein Projekt, an seinem Vorstellungsdatum.', note: 'Außerhalb der Skala: {names}.' },
-      tirada: { title: 'Stückzahl pro Projekt', desc: 'Von der größten zur kleinsten Auflage. Die Unterteilungen jedes Balkens trennen die Varianten.' },
       tipo: { title: 'Werktyp', desc: 'Am häufigsten ist {top}: {topN} von {total} Projekten.' },
       fabricante: { title: 'Werkhersteller', desc: '{a} und {b} kommen zusammen auf {n} von {total} Projekten.' },
       complicaciones: { title: 'Komplikationen', desc: 'Eine Uhr kann mehrere haben. Die Funktionen der Digitalmodule zählen gemeinsam als „Digital“.' },
@@ -59,23 +47,17 @@
       angulo: { title: 'Hebewinkel nach Kaliber', desc: 'Nachschlagetabelle: jedes Kaliber mit seinem Winkel und den Uhren, die es verwenden.', note: '≈ angenommener oder unbestätigter Winkel, laut der Notiz zur jeweiligen Uhr.', cols: ['Kaliber', 'Winkel', 'Uhren'] }
     },
     en: {
-      groups: { evolucion: 'Year by year', medidas: 'Case measurements', precio: 'Price and run size', movimiento: 'Movement and functions' },
+      groups: { evolucion: 'Year by year', caja: 'Case', movimiento: 'Movement and functions' },
       perYear: 'Per year', cumulative: 'Cumulative',
       table: { show: 'Show table', hide: 'Hide table' },
       pick: 'Click to open the sheet', filter: 'Click to filter',
       more: 'Show all', less: 'Show fewer',
-      year: 'Year', watch: 'Watch', watches: 'watches', projects: 'Projects', median: 'Median',
-      variants: 'Variants', and: 'and', over: 'over {v}',
-      proyectos: { title: 'Projects per year', titleCum: 'Cumulative projects', desc: '{n} projects between {y0} and {y1}. The busiest year is {peak}, with {peakN}.' },
-      unidades: { title: 'Units per year', titleCum: 'Cumulative units', desc: '{units} units produced in total. The biggest year is {peak}: {peakN}.' },
-      volumen: { title: 'Order volume per year', titleCum: 'Cumulative order volume', desc: 'Units times launch price: {vol} in total.', note: 'No price or no known units: {names}.' },
+      year: 'Year', watch: 'Watch', watches: 'watches', median: 'Median',
+      proyectos: { title: 'Projects per year', titleCum: 'Cumulative projects', desc: '{n} projects between {y0} and {y1}. The year with the most projects is {peak}, with {peakN}.' },
       diametro: { title: 'Case diameter', desc: 'Each dot is a watch. Half of them measure between {q1} and {q3}; the median is {med}.' },
       l2l: { title: 'Diameter and lug to lug', desc: '{n} of {total} projects have the lug to lug recorded.' },
       grosor: { title: 'Diameter and thickness', desc: '{n} of {total} projects have the thickness recorded; the median is {med}.' },
       correa: { title: 'Diameter and lug width', desc: 'Each row is a lug width and each dot a watch by its diameter. The most common width is {top}.' },
-      precio: { title: 'Launch price', desc: 'Each dot is a project, in 25 € steps. The median is {med}.' },
-      precioAno: { title: 'Launch price over the years', desc: 'Each dot is a project, placed at its release date.', note: 'Off the scale: {names}.' },
-      tirada: { title: 'Units per project', desc: 'From the largest run to the smallest. The breaks in each bar separate its variants.' },
       tipo: { title: 'Movement type', desc: 'The most common is {top}: {topN} of {total} projects.' },
       fabricante: { title: 'Movement maker', desc: '{a} and {b} account for {n} of {total} projects.' },
       complicaciones: { title: 'Complications', desc: 'A watch can have several. The functions of digital modules are counted together as “Digital”.' },
@@ -118,14 +100,14 @@
 
   HDR.analisis = {
     txt: t,
-    groups: ['evolucion', 'medidas', 'precio', 'movimiento'],
+    groups: ['evolucion', 'caja', 'movimiento'],
     summary: summary,
     quantile: quantile,
 
     // Devuelve las tarjetas listas para HC.card, cada una con su grupo.
     //   o.cumulative  columnas acumuladas en vez de por año
     //   o.onPick(id)  al pulsar un reloj
-    //   o.onFilter(dim, key), o.selected, o.listFor(dim)  gráficas enlazadas (propuesta 3)
+    //   o.onFilter(dim, key), o.selected, o.listFor(dim)  gráficas enlazadas con los filtros
     build: function (list, options) {
       var o = options || {};
       if (!list.length) return [];
@@ -143,67 +125,51 @@
       var yearList = listFor('year');
       var yearly = HDR.yearly(yearList);
       var cats = yearly.map(function (r) { return String(r.year); });
-      function rowSum(by) { return by.rswc + by.sys + by.otros; }
-      function peak(field) {
-        var best = null;
-        yearly.forEach(function (r) { var v = rowSum(r[field]); if (!best || v > best.v) best = { year: r.year, v: v }; });
-        return best;
-      }
-      function series(field) {
+      function series() {
         return HDR.GROUPS.map(function (g) {
           var acc = 0;
           return {
             key: g, label: HDR.laneName(g),
-            values: yearly.map(function (r) { if (o.cumulative) { acc += r[field][g]; return acc; } return r[field][g]; })
+            values: yearly.map(function (r) { if (o.cumulative) { acc += r.n[g]; return acc; } return r.n[g]; })
           };
         });
       }
-      function yearTable(field, fmt) {
-        var s = series(field);
-        return {
-          cols: [L.year].concat(laneCols(), [V.total]),
-          rows: yearly.map(function (r, i) {
-            var vals = s.map(function (x) { return x.values[i]; });
-            return [String(r.year)].concat(vals.map(fmt), [fmt(HDR.sum(vals))]);
-          })
-        };
-      }
-      function yearCard(id, field, fmt, axisFmt, desc, note) {
+      if (yearly.length) {
+        var span = HDR.yearSpan(yearList), best = null;
+        yearly.forEach(function (r) { if (!best || r.items.length > best.items.length) best = r; });
         add({
-          id: id, group: 'evolucion', title: o.cumulative ? L[id].titleCum : L[id].title, desc: desc, note: note,
+          id: 'proyectos', group: 'evolucion', title: o.cumulative ? L.proyectos.titleCum : L.proyectos.title,
+          desc: fill(L.proyectos.desc, { n: f.int(yearList.length), y0: span.min, y1: span.max, peak: best.year, peakN: f.int(best.items.length) }),
           legend: HC.laneLegend(),
           draw: function (plot) {
             HC.columns(plot, {
-              cats: cats, series: series(field), fmt: fmt, axisFmt: axisFmt, integer: true,
+              cats: cats, series: series(), fmt: f.int, axisFmt: f.int, integer: true,
               tipNote: function (i) { return yearly[i].items.length ? names(yearly[i].items.slice().sort(HDR.byDateAsc), 8) : null; },
               onPick: o.onFilter ? function (i) { o.onFilter('year', yearly[i].year); } : null,
               dim: function (i) { return selected.year !== undefined && selected.year !== null && selected.year !== yearly[i].year; }
             });
           },
-          table: function () { return yearTable(field, fmt); }
+          table: function () {
+            var sr = series();
+            return {
+              cols: [L.year].concat(laneCols(), [V.total]),
+              rows: yearly.map(function (r, i) {
+                var vals = sr.map(function (x) { return x.values[i]; });
+                return [String(r.year)].concat(vals.map(f.int), [f.int(HDR.sum(vals))]);
+              })
+            };
+          }
         });
       }
-      if (yearly.length) {
-        var tot = HDR.totals(yearList);
-        var pN = peak('n'), pU = peak('units');
-        yearCard('proyectos', 'n', f.int, f.int,
-          fill(L.proyectos.desc, { n: f.int(yearList.length), y0: tot.yearMin, y1: tot.yearMax, peak: pN.year, peakN: f.int(pN.v) }));
-        yearCard('unidades', 'units', f.int, f.int,
-          fill(L.unidades.desc, { units: f.int(tot.units), peak: pU.year, peakN: f.int(pU.v) }));
-        var noVolume = yearList.filter(function (z) { return !z.volume; });
-        yearCard('volumen', 'volume', f.eur, f.eurShort,
-          fill(L.volumen.desc, { vol: f.eur(tot.volume) }),
-          noVolume.length ? fill(L.volumen.note, { names: names(noVolume, 8) }) : null);
-      }
 
-      // ------------------------------------------------------------- Medidas
+      // ---------------------------------------------------------------- Caja
       var withD = list.filter(function (z) { return HDR.val(z, 'case_diameter'); });
       var dScale = null;
       if (withD.length) {
         var sD = summary(withD.map(function (z) { return z.case_diameter; }), 0.5);
         dScale = { min: Math.floor(sD.min), max: Math.max(Math.ceil(sD.insideMax), Math.floor(sD.min) + 4) };
         add({
-          id: 'diametro', group: 'medidas', title: L.diametro.title,
+          id: 'diametro', group: 'caja', title: L.diametro.title,
           desc: fill(L.diametro.desc, { q1: f.num(sD.q1), q3: f.mm(sD.q3), med: f.mm(sD.median) }),
           legend: HC.laneLegend(),
           draw: function (plot) {
@@ -232,7 +198,7 @@
         var labels = [byY[byY.length - 1].id];
         if (byY[0][field] !== byY[byY.length - 1][field]) labels.push(byY[0].id);
         add({
-          id: id, group: 'medidas', title: L[id].title, desc: desc, legend: HC.laneLegend(),
+          id: id, group: 'caja', title: L[id].title, desc: desc, legend: HC.laneLegend(),
           draw: function (plot) {
             HC.scatter(plot, {
               points: pts.map(function (z) { return { x: z.case_diameter, y: z[field], key: z.group, label: z.title, id: z.id }; }),
@@ -262,7 +228,7 @@
         var topW = widths[0];
         var rowsS = widths.slice().sort(function (a, b) { return b.key - a.key; });
         add({
-          id: 'correa', group: 'medidas', title: L.correa.title,
+          id: 'correa', group: 'caja', title: L.correa.title,
           desc: fill(L.correa.desc, { top: f.mm(topW.key) + ' (' + topW.total + ' ' + L.watches + ')' }),
           legend: HC.laneLegend(),
           draw: function (plot) {
@@ -287,90 +253,6 @@
         });
       }
 
-      // ------------------------------------------------------ Precio y tirada
-      var withP = list.filter(function (z) { return HDR.isNum(z.price); });
-      if (withP.length) {
-        var sP = summary(withP.map(function (z) { return z.price; }), 25);
-        var pMax = Math.max(100, Math.ceil(sP.insideMax / 100) * 100);
-        var offScale = withP.filter(function (z) { return z.price >= pMax; });
-        add({
-          id: 'precio', group: 'precio', title: L.precio.title, desc: fill(L.precio.desc, { med: f.eur(sP.median) }),
-          legend: HC.laneLegend(),
-          draw: function (plot) {
-            HC.dots(plot, {
-              items: withP.map(function (z) { return dot(z, z.price); }),
-              bin: 25, min: 0, max: pMax, tickEvery: 4, tickWidth: 38, fmt: f.eur, unit: '€', valueLabel: V.spec.price,
-              median: sP.median, medianLabel: L.median + ' ' + f.eur(sP.median),
-              onPick: o.onPick, pickHint: hint
-            });
-          },
-          table: function () {
-            return {
-              cols: [L.watch, V.spec.price],
-              rows: withP.slice().sort(function (a, b) { return (b.price - a.price) || HDR.byTitle(a, b); })
-                .map(function (z) { return [z.title, f.eur(z.price)]; })
-            };
-          }
-        });
-        var inScale = withP.filter(function (z) { return z.price < pMax; });
-        if (inScale.length > 2) {
-          add({
-            id: 'precioAno', group: 'precio', title: L.precioAno.title, desc: L.precioAno.desc, legend: HC.laneLegend(),
-            note: offScale.length ? fill(L.precioAno.note, {
-              names: offScale.map(function (z) { return z.title + ' (' + f.eur(z.price) + ')'; }).join(', ')
-            }) : null,
-            draw: function (plot) {
-              HC.scatter(plot, {
-                points: inScale.map(function (z) { return { x: z.when, y: z.price, key: z.group, label: z.title, id: z.id }; }),
-                xLabel: V.spec.released, yLabel: V.spec.price + ' (€)',
-                tickX: function (x) { return String(Math.round(x)); },
-                fmtX: function (x) {
-                  var y = Math.floor(x + 1e-6), mth = Math.round((x - y) * 12);
-                  return V.monthsShort[Math.min(11, mth)] + ' ' + y;
-                },
-                fmtY: f.eur, onPick: o.onPick, pickHint: hint
-              });
-            },
-            table: function () {
-              return {
-                cols: [L.watch, V.spec.released, V.spec.price],
-                rows: withP.slice().sort(HDR.byDateAsc).map(function (z) { return [z.title, HDR.released(z), f.eur(z.price)]; })
-              };
-            }
-          });
-        }
-      }
-
-      var withU = list.filter(function (z) { return z.unitsTotal > 0; })
-        .sort(function (a, b) { return (b.unitsTotal - a.unitsTotal) || HDR.byTitle(a, b); });
-      if (withU.length) {
-        add({
-          id: 'tirada', group: 'precio', title: L.tirada.title, desc: L.tirada.desc, legend: HC.laneLegend(),
-          draw: function (plot) {
-            HC.bars(plot, {
-              rows: withU.map(function (z) {
-                var models = z.models || [];
-                return {
-                  id: z.id, label: z.title, total: z.unitsTotal,
-                  segs: z.unitsList.map(function (u, i) {
-                    return { key: z.group, v: u, label: (models[i] && models[i].trim()) || V.singleVariant };
-                  })
-                };
-              }),
-              dense: true, limit: 12, moreLabel: L.more + ' (' + withU.length + ')', lessLabel: L.less,
-              onPick: o.onPick, pickHint: hint
-            });
-          },
-          table: function () {
-            return {
-              cols: [L.watch, L.variants, V.spec.units],
-              rows: withU.map(function (z) { return [z.title, String(z.unitsList.length), f.int(z.unitsTotal)]; })
-            };
-          }
-        });
-      }
-
-      // ------------------------------------------------ Movimiento y funciones
       // Barras por categoría, repartidas por colección. Con o.onFilter, cada fila filtra el resto.
       function categoryCard(id, dim, rowsOf, desc, extra) {
         var src = listFor(dim);
@@ -378,7 +260,7 @@
         if (!groups.length) return;
         var x = extra || {};
         add({
-          id: id, group: 'movimiento', title: L[id].title,
+          id: id, group: x.group || 'movimiento', title: L[id].title,
           desc: typeof desc === 'function' ? desc(groups, src) : desc,
           legend: HC.laneLegend(),
           draw: function (plot) {
@@ -410,6 +292,17 @@
         return groups;
       }
 
+      categoryCard('hermeticidad', 'water', function (src) {
+        var groups = HDR.countBy(src, function (z) { return HDR.isNum(z.water_resist) ? z.water_resist : null; });
+        var top = groups[0];
+        groups.forEach(function (g) { g.isTop = g === top; });
+        return labelled(groups.sort(function (a, b) { return a.key - b.key; }), function (k) { return f.m(k); });
+      }, function (groups) {
+        var top = groups.filter(function (g) { return g.isTop; })[0];
+        return fill(L.hermeticidad.desc, { top: top.label + ' (' + top.total + ' ' + L.watches + ')' });
+      }, { group: 'caja' });
+
+      // ------------------------------------------------ Movimiento y funciones
       categoryCard('tipo', 'movement', function (src) {
         return labelled(HDR.countBy(src, function (z) { return z.movement_type || null; }), function (k) { return V.movement[k] || k; });
       }, function (groups, src) {
@@ -435,16 +328,6 @@
       }, function (groups) {
         var nChrono = HDR.sum(groups.map(function (g) { return g.total; }));
         return nChrono === 1 ? L.cronografos.descOne : fill(L.cronografos.desc, { n: nChrono });
-      });
-
-      categoryCard('hermeticidad', 'water', function (src) {
-        var groups = HDR.countBy(src, function (z) { return HDR.isNum(z.water_resist) ? z.water_resist : null; });
-        var top = groups[0];
-        groups.forEach(function (g) { g.isTop = g === top; });
-        return labelled(groups.sort(function (a, b) { return a.key - b.key; }), function (k) { return f.m(k); });
-      }, function (groups) {
-        var top = groups.filter(function (g) { return g.isTop; })[0];
-        return fill(L.hermeticidad.desc, { top: top.label + ' (' + top.total + ' ' + L.watches + ')' });
       });
 
       // Ángulos de levante: una tabla de consulta, no una gráfica.

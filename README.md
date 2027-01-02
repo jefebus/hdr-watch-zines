@@ -187,7 +187,19 @@ HdR zines/
    cmake --build . --target pdf-mywatch
    ```
 
-The index and timeline pages are generated dynamically from `zines_data.json`, so no manual HTML edits are needed.
+The website is generated dynamically from `zines_data.json`, so no manual HTML edits are needed.
+
+## Website
+
+The pages at the repository root (`index.html`, `timeline.html`, `watch.html`, `stats.html` and `compare.html`) are thin entry points: they all load the same small application from the `web/` folder, which shows the view that matches the address (catalog, timeline, watch sheet, charts or comparison). It is plain HTML, CSS and JavaScript with no build step and no external requests; the fonts are bundled in `web/fonts/`.
+
+- `web/config.js`: where data, photos, page images and PDFs are read from.
+- `web/core.js`, `web/typ.js`: data loading, vocabulary and the zine text reader.
+- `web/charts.js`, `web/analisis.js`: the charts.
+- `web/i18n.js`: interface texts in Spanish, German and English.
+- `web/app.js`, `web/app.css`: views, filters, navigation and styles.
+
+To try it locally, serve the repository root (for example `python3 -m http.server`) and open `index.html`.
 
 
 # License Notice
