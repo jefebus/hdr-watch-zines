@@ -69,13 +69,13 @@
 - Hermeticidad: 70 m (7 ATM)
 - Plexiglás abombado con lupa moldeada en el interior
 - Bisel bidireccional sin clics, con inserto de aluminio
-- Corona pulida, sin firmar
+- Corona roscada, sin firmar
 - Luminiscencia blanca verdosa
 - Fecha en rojo a las 3
 - Automático Miyota 8215
 - 21 rubíes, 21.600 a/h, reserva de marcha de 42 h
 - Trasera roscada lobulada
-- Correa de caucho FKM
+- Correa de caucho FKM: 20 mm, hebilla de 18 mm
 - Versiones: Worldtimer y Black
 - Edición limitada: 75 unidades de cada versión
 ]

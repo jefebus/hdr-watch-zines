@@ -2582,7 +2582,7 @@
     "price": 165,
     "case_diameter": 39,
     "case_height": 14,
-    "strap_width": null,
+    "strap_width": 20,
     "movement_type": "automatic",
     "movement_id": "8215",
     "lift_angle": 49,
